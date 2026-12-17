@@ -1,6 +1,17 @@
-![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. An ASCII train passes the TV Tower under a full moon.](assets/tashkent.svg)
+[![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. An ASCII train passes the TV Tower under a full moon.](assets/tashkent.svg)](https://doniyorabd.github.io/DoniyorABD/#night)
 
 ![GitHub dashboard for DoniyorABD. Public and private repository totals, commits, streaks and estimated language shares. The private snapshot date appears on the card.](assets/dashboard.svg)
+
+## Tashkent Night Arcade
+
+Pick a game. Play with your keyboard or touchscreen. High scores stay in your browser.
+
+<p align="center">
+<a href="https://doniyorabd.github.io/DoniyorABD/#night"><img src="assets/night.svg" width="49%" alt="Night Line · Route 56 riders to East Gate by midnight"></a>
+<a href="https://doniyorabd.github.io/DoniyorABD/#rush"><img src="assets/rush.svg" width="49%" alt="Signal Rush · Match signals in four lanes"></a><br>
+<a href="https://doniyorabd.github.io/DoniyorABD/#market"><img src="assets/market.svg" width="49%" alt="Market Panic · Trade through a fictional market crash"></a>
+<a href="https://doniyorabd.github.io/DoniyorABD/#deploy"><img src="assets/deploy.svg" width="49%" alt="Deploy at Midnight · Fix five incidents in 90 seconds"></a>
+</p>
 
 ## Experience
 
@@ -23,11 +34,7 @@ I work in finance and build software for the people who rely on the numbers.
 | Developer tools and integrations | Rust · Go · REST APIs · Telegram bots · MCP |
 | Hosting and deployment | Linux · Docker Compose · Coolify · Cloudflare |
 
-## Try my work
-
-The first challenge is a miniature version of a stock reconciliation problem. Find the missing units in three rounds.
-
-[![Play The Missing Units. Two reports disagree. Find out why in three rounds.](assets/quest.svg)](https://github.com/DoniyorABD/DoniyorABD/blob/main/quest/01.md)
+## Open source
 
 [![SmartUp API Skill • An open-source Python toolkit for offline ERP API search in Uzbek, Russian and English](assets/smartup.svg)](https://github.com/DoniyorABD/smartup-api-skill)
 

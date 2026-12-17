@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 480 172" xml:space="preserve">
+<style>
+text{font-family:"Courier New",monospace;white-space:pre;font-weight:bold}
+@keyframes ride{from{transform:translateX(-115px)}to{transform:translateX(500px)}}
+@keyframes drop{from{transform:translateY(-68px)}to{transform:translateY(55px)}}
+@keyframes draw{0%{stroke-dashoffset:580}83%,100%{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:.2}}
+.b{animation:blink 1.5s steps(2) infinite}
+.train{animation:ride 11s linear -4s infinite}
+.signals{animation:drop 2s linear infinite}
+.chart{animation:draw 5s linear infinite;stroke-dasharray:580}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.train{transform:translateX(162px)}}
+</style>
+<rect width="480" height="172" rx="5" fill="#111110"/>
+<rect x="1" y="1" width="478" height="170" rx="5" fill="none" stroke="#474744"/>
+<clipPath id="clip"><rect x="18" y="39" width="444" height="51"/></clipPath>
+<text x="18" y="26" font-size="14" fill="#bbbbba" >04  /  SIMULATION</text>
+<text x="373" y="26" font-size="15" fill="#fafaf3" >[ PLAY &gt; ]</text>
+<g clip-path="url(#clip)">
+<text x="20" y="50" font-size="14" fill="#94948f" >+------+</text>
+<text x="20" y="65" font-size="14" fill="#efefeb" >| EDGE |</text>
+<text x="20" y="81" font-size="14" fill="#94948f" >+------+</text>
+<text x="90" y="66" font-size="12" fill="#989895" >&gt;&gt;</text>
+<text x="43" y="91" font-size="12" fill="#888" >+++</text>
+<text x="112" y="50" font-size="14" fill="#94948f" >+------+</text>
+<text x="112" y="65" font-size="14" fill="#efefeb" >| API  |</text>
+<text x="112" y="81" font-size="14" fill="#94948f" >+------+</text>
+<text x="182" y="66" font-size="12" fill="#989895" >&gt;&gt;</text>
+<text x="135" y="91" font-size="12" fill="#888" >+++</text>
+<text x="204" y="50" font-size="14" fill="#94948f" >+------+</text>
+<text x="204" y="65" font-size="14" fill="#efefeb" >|QUEUE |</text>
+<text x="204" y="81" font-size="14" fill="#94948f" >+------+</text>
+<text x="274" y="66" font-size="12" fill="#989895" >&gt;&gt;</text>
+<text x="227" y="91" font-size="12" fill="#fff" class="b">!!!</text>
+<text x="296" y="50" font-size="14" fill="#94948f" >+------+</text>
+<text x="296" y="65" font-size="14" fill="#efefeb" >|CACHE |</text>
+<text x="296" y="81" font-size="14" fill="#94948f" >+------+</text>
+<text x="366" y="66" font-size="12" fill="#989895" >&gt;&gt;</text>
+<text x="319" y="91" font-size="12" fill="#888" >+++</text>
+<text x="388" y="50" font-size="14" fill="#94948f" >+------+</text>
+<text x="388" y="65" font-size="14" fill="#efefeb" >|  DB  |</text>
+<text x="388" y="81" font-size="14" fill="#94948f" >+------+</text>
+<text x="411" y="91" font-size="12" fill="#888" >+++</text>
+</g>
+<text x="18" y="124" font-size="28" fill="#efefeb" >Deploy at Midnight</text>
+<text x="18" y="150" font-size="16" fill="#bcbcb8" >Fix five incidents in 90 seconds</text>
+</svg>

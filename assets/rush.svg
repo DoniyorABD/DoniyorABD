@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 480 172" xml:space="preserve">
+<style>
+text{font-family:"Courier New",monospace;white-space:pre;font-weight:bold}
+@keyframes ride{from{transform:translateX(-115px)}to{transform:translateX(500px)}}
+@keyframes drop{from{transform:translateY(-68px)}to{transform:translateY(55px)}}
+@keyframes draw{0%{stroke-dashoffset:580}83%,100%{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:.2}}
+.b{animation:blink 1.5s steps(2) infinite}
+.train{animation:ride 11s linear -4s infinite}
+.signals{animation:drop 2s linear infinite}
+.chart{animation:draw 5s linear infinite;stroke-dasharray:580}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.train{transform:translateX(162px)}}
+</style>
+<rect width="480" height="172" rx="5" fill="#111110"/>
+<rect x="1" y="1" width="478" height="170" rx="5" fill="none" stroke="#474744"/>
+<clipPath id="clip"><rect x="18" y="39" width="444" height="51"/></clipPath>
+<text x="18" y="26" font-size="14" fill="#bbbbba" >02  /  RHYTHM</text>
+<text x="373" y="26" font-size="15" fill="#fafaf3" >[ PLAY &gt; ]</text>
+<g clip-path="url(#clip)">
+<text x="18" y="80" font-size="14" fill="#878783" >-----------------------------------------------------</text>
+<text x="40" y="65" font-size="17" fill="#efefeb" >[D]</text>
+<g class="signals" style="animation-delay:-0.35s">
+<text x="85" y="67" font-size="17" fill="#b9b9b4" >###</text>
+<text x="85" y="23" font-size="17" fill="#b9b9b4" >###</text>
+<text x="85" y="-21" font-size="17" fill="#b9b9b4" >###</text>
+</g>
+<text x="153" y="65" font-size="17" fill="#efefeb" >[F]</text>
+<g class="signals" style="animation-delay:-0.87s">
+<text x="198" y="67" font-size="17" fill="#b9b9b4" >###</text>
+<text x="198" y="23" font-size="17" fill="#b9b9b4" >###</text>
+<text x="198" y="-21" font-size="17" fill="#b9b9b4" >###</text>
+</g>
+<text x="266" y="65" font-size="17" fill="#efefeb" >[J]</text>
+<g class="signals" style="animation-delay:-1.3900000000000001s">
+<text x="311" y="67" font-size="17" fill="#b9b9b4" >###</text>
+<text x="311" y="23" font-size="17" fill="#b9b9b4" >###</text>
+<text x="311" y="-21" font-size="17" fill="#b9b9b4" >###</text>
+</g>
+<text x="379" y="65" font-size="17" fill="#efefeb" >[K]</text>
+<g class="signals" style="animation-delay:-1.9100000000000001s">
+<text x="424" y="67" font-size="17" fill="#b9b9b4" >###</text>
+<text x="424" y="23" font-size="17" fill="#b9b9b4" >###</text>
+<text x="424" y="-21" font-size="17" fill="#b9b9b4" >###</text>
+</g>
+</g>
+<text x="18" y="124" font-size="28" fill="#efefeb" >Signal Rush</text>
+<text x="18" y="150" font-size="16" fill="#bcbcb8" >Hit the beat across four lanes</text>
+</svg>
