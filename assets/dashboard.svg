@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="716" viewBox="0 0 1080 716">
-<title>DoniyorABD | 850 authored commits in 365 days, 69 active days, 13 day best streak</title>
+<title>DoniyorABD | 851 authored commits in 365 days, 69 active days, 13 day best streak</title>
 <defs><clipPath id="mask"><circle cx="79" cy="112" r="45"/></clipPath>
 <filter id="mono"><feColorMatrix type="saturate" values="0"/></filter>
 <linearGradient id="fill" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity=".01"/></linearGradient></defs>
@@ -21,7 +21,7 @@
 <text x="349" y="228" fill="#b5b5b1" font-size="15" text-anchor="middle" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">Stars</text>
 <path d="M26 249H373" stroke="#454544" stroke-width="1" fill="none" />
 <text x="28" y="280" fill="#b5b5b1" font-size="16" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">COMMITS</text>
-<text x="28" y="326" fill="#f6f6f3" font-size="42" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">850</text>
+<text x="28" y="326" fill="#f6f6f3" font-size="42" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">851</text>
 <text x="28" y="355" fill="#b5b5b1" font-size="16" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">Last 365 days</text>
 <text x="231" y="280" fill="#b5b5b1" font-size="16" text-anchor="middle" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">Current</text>
 <text x="231" y="322" fill="#f6f6f3" font-size="31" text-anchor="middle" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">4</text>
@@ -30,15 +30,15 @@
 <text x="330" y="322" fill="#f6f6f3" font-size="31" text-anchor="middle" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">13</text>
 <text x="330" y="355" fill="#b5b5b1" font-size="16" text-anchor="middle" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">days</text>
 <text x="420" y="84" fill="#b5b5b1" font-size="16" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">DAILY COMMITS</text>
-<text x="1052" y="84" fill="#f6f6f3" font-size="17" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">139 in 31 days</text>
+<text x="1052" y="84" fill="#f6f6f3" font-size="17" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">140 in 31 days</text>
 <text x="455" y="201.0" fill="#b5b5b1" font-size="13" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">0</text>
 <path d="M465 196.0H1046" stroke="#454544" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
 <text x="455" y="156.0" fill="#b5b5b1" font-size="13" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">17</text>
 <path d="M465 151.0H1046" stroke="#454544" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
 <text x="455" y="111.0" fill="#b5b5b1" font-size="13" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">34</text>
 <path d="M465 106.0H1046" stroke="#454544" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
-<path d="M465.0 190.71L484.3 196.0L503.6 196.0L522.9 196.0L542.2 177.47L561.5 196.0L580.8 196.0L600.1 196.0L619.4 196.0L638.7 185.41L658.0 196.0L677.3 196.0L696.6 196.0L715.9 196.0L735.2 190.71L754.5 193.35L773.8 193.35L793.1 196.0L812.4 180.12L831.7 196.0L851.0 182.76L870.3 196.0L889.6 148.35L908.9 132.47L928.2 188.06L947.5 196.0L966.8 196.0L986.1 188.06L1005.4 108.65L1024.7 135.12L1044.0 177.47V196H465Z" stroke="none" stroke-width="0" fill="url(#fill)" />
-<path d="M465.0 190.71L484.3 196.0L503.6 196.0L522.9 196.0L542.2 177.47L561.5 196.0L580.8 196.0L600.1 196.0L619.4 196.0L638.7 185.41L658.0 196.0L677.3 196.0L696.6 196.0L715.9 196.0L735.2 190.71L754.5 193.35L773.8 193.35L793.1 196.0L812.4 180.12L831.7 196.0L851.0 182.76L870.3 196.0L889.6 148.35L908.9 132.47L928.2 188.06L947.5 196.0L966.8 196.0L986.1 188.06L1005.4 108.65L1024.7 135.12L1044.0 177.47" stroke="#f6f6f3" stroke-width="2" fill="none" />
+<path d="M465.0 190.71L484.3 196.0L503.6 196.0L522.9 196.0L542.2 177.47L561.5 196.0L580.8 196.0L600.1 196.0L619.4 196.0L638.7 185.41L658.0 196.0L677.3 196.0L696.6 196.0L715.9 196.0L735.2 190.71L754.5 193.35L773.8 193.35L793.1 196.0L812.4 180.12L831.7 196.0L851.0 182.76L870.3 196.0L889.6 148.35L908.9 132.47L928.2 188.06L947.5 196.0L966.8 196.0L986.1 188.06L1005.4 108.65L1024.7 135.12L1044.0 174.82V196H465Z" stroke="none" stroke-width="0" fill="url(#fill)" />
+<path d="M465.0 190.71L484.3 196.0L503.6 196.0L522.9 196.0L542.2 177.47L561.5 196.0L580.8 196.0L600.1 196.0L619.4 196.0L638.7 185.41L658.0 196.0L677.3 196.0L696.6 196.0L715.9 196.0L735.2 190.71L754.5 193.35L773.8 193.35L793.1 196.0L812.4 180.12L831.7 196.0L851.0 182.76L870.3 196.0L889.6 148.35L908.9 132.47L928.2 188.06L947.5 196.0L966.8 196.0L986.1 188.06L1005.4 108.65L1024.7 135.12L1044.0 174.82" stroke="#f6f6f3" stroke-width="2" fill="none" />
 <circle cx="465.0" cy="190.71" r="2.6" fill="#f6f6f3"/>
 <text x="465.0" y="218" fill="#b5b5b1" font-size="13" text-anchor="middle" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">17 Nov</text>
 <circle cx="484.3" cy="196.0" r="2.6" fill="#f6f6f3"/>
@@ -74,7 +74,7 @@
 <circle cx="986.1" cy="188.06" r="2.6" fill="#f6f6f3"/>
 <circle cx="1005.4" cy="108.65" r="2.6" fill="#f6f6f3"/>
 <circle cx="1024.7" cy="135.12" r="2.6" fill="#f6f6f3"/>
-<circle cx="1044.0" cy="177.47" r="4" fill="#f6f6f3"/>
+<circle cx="1044.0" cy="174.82" r="4" fill="#f6f6f3"/>
 <text x="1044.0" y="218" fill="#b5b5b1" font-size="13" text-anchor="middle" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">17 Dec</text>
 <text x="420" y="257" fill="#b5b5b1" font-size="16" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">COMMIT CALENDAR</text>
 <text x="1052" y="257" fill="#f6f6f3" font-size="17" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">69 active days</text>
@@ -464,7 +464,7 @@
 <text x="28" y="491" fill="#f6f6f3" font-size="17" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">Private repos</text>
 <text x="364" y="491" fill="#f6f6f3" font-size="19" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">24</text>
 <text x="28" y="524" fill="#f6f6f3" font-size="17" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">Public commits</text>
-<text x="364" y="524" fill="#f6f6f3" font-size="19" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">10</text>
+<text x="364" y="524" fill="#f6f6f3" font-size="19" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">11</text>
 <text x="28" y="557" fill="#f6f6f3" font-size="17" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">Private commits</text>
 <text x="364" y="557" fill="#f6f6f3" font-size="19" text-anchor="end" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:bold">840</text>
 <text x="28" y="590" fill="#f6f6f3" font-size="17" text-anchor="start" style="font-family: 'Courier New', 'Liberation Mono', monospace;font-weight:normal">Repos with commits</text>
