@@ -4,7 +4,7 @@ from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from math import sin, cos, pi, log1p
-from urllib.request import urlopen
+
 from xml.etree import ElementTree
 import hashlib
 import json
@@ -113,6 +113,8 @@ STACK_LABELS = set(EXTENSIONS.values()) | set(STACK_RULES)
 
 def summarize(repos, start, end):
     result = dict(as_of=end, repositories=0, stars=0, bytes=Counter(), stack=Counter())
+    result.update(hours=[0]*24,weekdays=[0]*7,prior=0,workflows=0)
+    prior=(date.fromisoformat(start)-timedelta(days=365)).isoformat()
     result.update({key:Counter() for key in DATE_KEYS})
     for repo in repos:
         result['repositories'] += 1
@@ -133,6 +135,8 @@ def summarize(repos, start, end):
                 path = entry['path'].lower()
                 if SKIP.intersection(path.split('/')) or re.search(r'\.(min|generated|bundle|g|freezed)\.[^.]+$',path):
                     continue
+                if re.fullmatch(STACK_RULES['GitHub Actions'],path):
+                    result['workflows'] += 1
                 found.update(tool for tool, pattern in STACK_RULES.items() if re.search(pattern, path))
                 lang = EXTENSIONS.get(path.rsplit('.',1)[-1])
                 if lang:
@@ -141,11 +145,16 @@ def summarize(repos, start, end):
             found.update(lang for lang, size in sizes.items() if size >= 4096)
             result['stack'].update(found)
         latest = ''
-        for commit in pages(f'{endpoint}/commits?author={LOGIN}&since={start}T00:00:00Z'):
+        for commit in pages(f'{endpoint}/commits?author={LOGIN}&since={prior}T00:00:00Z'):
             if (commit.get('author') or {}).get('login') != LOGIN:
                 continue
             day = commit['commit']['author']['date'][:10]
+            if prior <= day < start:
+                result['prior']+=1
             if start <= day <= end:
+                local = datetime.fromisoformat(commit['commit']['author']['date'].replace('Z','+00:00')).astimezone(timezone(timedelta(hours=5)))
+                result['hours'][local.hour]+=1
+                result['weekdays'][local.weekday()]+=1
                 result['commits'][day] += 1
                 latest = max(day,latest)
         if latest:
@@ -153,7 +162,10 @@ def summarize(repos, start, end):
     return result
 
 def validate(data):
-    if set(data) - {'stack'} != {'as_of','repositories','stars','bytes',*DATE_KEYS}:
+    extra={'prior','hours','weekdays','workflows'}
+    if set(data) & extra and not extra.issubset(data):
+        raise ValueError('Incomplete activity metadata')
+    if set(data) - extra - {'stack'} != {'as_of','repositories','stars','bytes',*DATE_KEYS}:
         raise ValueError('Unexpected fields')
     def check_number(value):
         if type(value) is not int or value < 0:
@@ -176,6 +188,16 @@ def validate(data):
         for day,count in data[key].items():
             check_day(day)
             check_number(count)
+    if 'hours' in data:
+        check_number(data['prior'])
+        check_number(data['workflows'])
+        for k,size in [('hours',24),('weekdays',7)]:
+            if type(data[k]) is not list or len(data[k])!=size:
+                raise ValueError('Invalid time series')
+            for n in data[k]:
+                check_number(n)
+            if sum(data[k])!=sum(data['commits'].values()):
+                raise ValueError('Activity totals differ')
     return data
 
 def refresh_private(now):
@@ -241,7 +263,7 @@ def collect(now):
                 ('Issues',a['totalIssueContributions']+count(private,'issues')),
                 ('Reviews',a['totalPullRequestReviewContributions']+count(private,'reviews'))]
     stack = public['stack'] + Counter(private['stack']) if private.get('stack') else None
-    return (days,counts,profile,metrics,languages,sum(languages.values()),user['id'],private['as_of'],activity), stack
+    return (days,counts,profile,metrics,languages,sum(languages.values()),user['id'],private['as_of'],activity), stack, public, private, repos
 
 def streaks(counts):
     # Keep an unbroken streak through yesterday until today has ended.
@@ -250,16 +272,6 @@ def streaks(counts):
         current = current + 1 if value else 0
         best = max(best, current)
     return current, best
-
-def avatar(user_id):
-    if not user_id:
-        return ''
-    with urlopen(f'https://avatars.githubusercontent.com/u/{int(user_id)}?s=160', timeout=20) as f:
-        mime = f.headers.get_content_type()
-        image = f.read(120001)
-    if mime not in ('image/png', 'image/jpeg', 'image/webp') or len(image) > 120000:
-        return ''
-    return 'data:' + mime + ';base64,' + b64encode(image).decode()
 
 def render(days, counts, profile, metrics, languages, total_size, user_id, snapshot, activity):
     white, muted, line = '#f6f6f3', '#b5b5b1', '#454544'
@@ -289,11 +301,9 @@ def render(days, counts, profile, metrics, languages, total_size, user_id, snaps
     text(26,35,'$ github stats --user DoniyorABD',19,bold=True)
     text(1052,35,days[-1].strftime('%d %b %Y').upper()+'  /  UTC',16,muted,'end')
     path('M26 52H1054 M396 66V641 M26 384H1054 M26 652H1054',extra='stroke-dasharray="5 5"')
-    pic = avatar(user_id)
-    if pic:
-        add(f'<image x="34" y="67" width="90" height="90" xlink:href="{pic}" clip-path="url(#mask)" filter="url(#mono)"/>')
-    else:
-        text(79,121,'[DA]',28,white,'middle',True)
+    # ASCII night owl, drawn without an external image request.
+    for j,line in enumerate(["/|     |"+chr(92),"( '._.' )","( O   O )","|   V   |","( /___"+chr(92)+" )"," 'm---m' "]):
+        add(f'<text xml:space="preserve" x="78" y="{80+j*15}" font-size="17" fill="{white}" text-anchor="middle" style="{mono};font-weight:bold">{escape(line)}</text>')
     text(142,94,'Doniyor Abduxakimov',20,bold=True)
     text(142,120,'@DoniyorABD',18,muted)
     text(142,146,'Tashkent, Uzbekistan',16,muted)
@@ -411,24 +421,228 @@ def render_stack(stack):
     ElementTree.fromstring(svg)
     return svg
 
-def publish(filename, svg):
-    if filename not in ('dashboard.svg', 'stack.svg'):
+
+class Panel:
+    def __init__(self,height,title):
+        self.out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="{height}" viewBox="0 0 1080 {height}">',
+                  f'<title>{escape(title)}</title>',
+                  """<style>text{font-family:'Courier New','Liberation Mono',monospace}</style>""",
+                  f'<rect width="1080" height="{height}" fill="#111110"/>']
+    def label(self,x,y,value,size=16,c='#eeeeeb',a='start',weight=500):
+        self.out.append(f'<text x="{x:.1f}" y="{y:.1f}" fill="{c}" text-anchor="{a}" font-weight="{weight}" font-size="{size}">{escape(str(value))}</text>')
+    def bar(self,x,y,w,h,c='#d8d8d5'):
+        self.out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}"/>')
+    def path(self,d,c='#464644',fill='none',width=1):
+        self.out.append(f'<path d="{d}" stroke="{c}" fill="{fill}" stroke-width="{width}"/>')
+    def finish(self):
+        data='\n'.join(self.out+['</svg>']).encode()
+        ElementTree.fromstring(data)
+        return data
+
+def public_diff(repos, since):
+    # Only aggregate line counts, never patches or file names.
+    query="""query($owner:String!, $repo:String!, $start:GitTimestamp!, $page:String) {
+      repository(owner:$owner,name:$repo) {defaultBranchRef {target {
+        ... on Commit {history(first:100,after:$page,since:$start) {
+          nodes { additions deletions author {user { login }} }
+          pageInfo {hasNextPage endCursor}
+        }}
+      }}}
+    }"""
+    added=removed=0
+    for repo in repos:
+        if repo['fork'] or not repo['size'] or repo['private']:
+            continue
+        values=dict(owner=LOGIN,repo=repo['name'],start=since.isoformat()+'T00:00:00Z')
+        while True:
+            res=api('graphql',dict(query=query,variables=values))
+            ref=res['data']['repository']['defaultBranchRef']
+            if not ref:
+                break
+            history=ref['target']['history']
+            for row in history['nodes']:
+                if ((row['author'] or {}).get('user') or {}).get('login')==LOGIN:
+                    added+=row['additions']
+                    removed+=row['deletions']
+            if not history['pageInfo']['hasNextPage']:
+                break
+            values['page']=history['pageInfo']['endCursor']
+    return added,removed
+
+def breakdown(stats,public,private,lines):
+    days,counts,profile,metrics,languages,total,_,snapshot,activity=stats
+    q=Panel(690,'Commit trends, activity mix, local coding hours and public line changes')
+    t=q.label
+    gray='#b6b6b2'
+    t(28,37,'$ activity --compare',21,weight=700)
+    t(1052,36,'DEFAULT BRANCHES  /  365 DAYS',16,gray,'end')
+    q.path('M28 57H1052 M28 184H1052 M28 427H1052 M28 590H1052 M608 199V410 M608 445V572')
+    for i,(key,now,prev) in enumerate([('30 DAYS',sum(counts[-30:]),sum(counts[-60:-30])),('90 DAYS',sum(counts[-90:]),sum(counts[-180:-90])),('365 DAYS',sum(counts),private['prior']+public['prior'])]):
+        x=30+i*351
+        t(x,89,key,16,gray)
+        t(x,129,f'{now:,}',32,weight=700)
+        delta=f'{(now-prev)/prev:+.0%}' if prev else ('first activity' if now else 'no change')
+        t(x,159,f'vs {prev:,} prior  /  {delta}',16,gray)
+    t(28,218,'MONTHLY COMMITS',17,weight=700)
+    t(582,218,'Latest month to date',14,gray,'end')
+    months=Counter()
+    for d,c in zip(days,counts):
+        months[d.strftime('%Y-%m')]+=c
+    recent=sorted(months.items())[-12:]
+    for i,(m,n) in enumerate(recent):
+        x=50+i*46
+        h=115*n/max(1,max(months.values()))
+        q.bar(x-13,371-h,26,max(1,h),'#f6f6f4' if i==11 else '#a8a8a4')
+        if n:t(x,362-h,n,14,a='middle')
+        t(x,397,date.fromisoformat(m+'-01').strftime('%b'),15,gray,'middle')
+    t(633,218,'ACTIVITY MIX',17,weight=700)
+    t(1047,218,'log scale',14,gray,'end')
+    vals=[sum(counts),activity[0][1],activity[1][1],activity[2][1],metrics[-1][1]]
+    def vertex(i,r):
+        return 839+sin(i*2*pi/5)*r,321-cos(i*2*pi/5)*r
+    def polygon(rs):
+        return 'M'+'L'.join('%.2f %.2f'%vertex(i,r) for i,r in enumerate(rs))+'Z'
+    for r in [16,32,48,64]:
+        q.path(polygon([r]*5))
+    for i in range(5):
+        q.path('M839 321L%.2f %.2f'%vertex(i,64))
+    q.path(polygon([64*log1p(n)/log1p(max(1,*vals)) for n in vals]),'#eeeeed','#dddddd35',2)
+    for i,(key,(x,y)) in enumerate(zip(['Commits','PRs','Issues','Reviews','Repos'],[(839,245),(968,301),(926,405),(750,405),(710,301)])):
+        t(x,y,f'{key} {vals[i]}',15,a='middle')
+    t(28,462,'AUTHOR TIME  /  TASHKENT',16,weight=700)
+    hours,week=([a+b for a,b in zip(public[key],private[key])] for key in ('hours','weekdays'))
+    peak=hours.index(max(hours))
+    t(582,462,f'Peak {peak:02}:00–{peak:02}:59',15,gray,'end')
+    for i,v in enumerate(hours):
+        h=64*v/max(1,max(hours))
+        q.bar(32+i*23,543-h,16,max(h,1),'#f6f6f2' if i==peak else '#949490')
+        if i%3==0:t(40+i*23,567,f'{i:02}',14,gray,'middle')
+    for i,v in enumerate(week):
+        x=661+60*i
+        h=69*v/max(1,max(week))
+        q.bar(x-14,543-h,28,max(1,h),'#f6f6f2' if v==max(week) else '#949490')
+        t(x,535-h,v,14,a='middle')
+        t(x,567,'Mon Tue Wed Thu Fri Sat Sun'.split()[i],14,gray,'middle')
+    t(28,630,'PUBLIC LINES',17,weight=700)
+    t(28,658,'365 days',15,gray)
+    a,b=lines
+    for i,(key,v) in enumerate([('ADDED',a),('REMOVED',b),('NET',a-b)]):
+        x=289+i*266
+        t(x,625,key,15,gray)
+        t(x,660,f'{v:+,}' if i==2 else f'{v:,}',25,weight=700)
+    return q.finish()
+
+def badges(stats,public,private,history):
+    days,counts,profile,metrics,languages,total,_,snapshot,activity=stats
+    old=history.get('peaks',{})
+    night=sum(v for d in (private,public) for i,v in enumerate(d['hours']) if i<5 or i>=22)
+    rules=[('Polyglot',sum(v>=4096 for v in languages.values()),10,'languages'),
+           ('Architect',profile[0],25,'repos'),
+           ('Marathon',streaks(counts)[1],30,'days in a row'),
+           ('Night Owl',night,100,'night commits'),
+           ('Automator',public['workflows']+private['workflows'],20,'workflows'),
+           ('Centurion',sum(counts),1000,'commits')]
+    peaks={key:max(v,old.get(key,0)) for key,v,goal,unit in rules}
+    history['peaks']=peaks
+    score=sum(min(100,100*peaks[key]//goal) for key,v,goal,unit in rules)
+    wins=sum(peaks[key]>=goal for key,v,goal,unit in rules)
+    q=Panel(380,'Achievements and high scores')
+    t=q.label
+    t(28,39,'$ achievements',21,weight=700)
+    t(1052,39,f'LEVEL {1+score//100:02}   /   {score} XP   /   {wins} OF 6 UNLOCKED',17,a='end')
+    q.path('M26 60H1054 M369 78V356 M713 78V356 M28 211H1052')
+    for i,(key,v,goal,unit) in enumerate(rules):
+        x=30+(i%3)*344
+        y=101+148*(i//3)
+        value=peaks[key]
+        won=value>=goal
+        t(x,y,('[*] ' if won else '[ ] ')+key,21,'#fbfbf5' if won else '#c3c3be',weight=700)
+        t(x,y+34,f'{value:,} / {goal:,} {unit}',16,'#bfbfba')
+        for j in range(20):
+            q.bar(x+15*j,y+54,12,10,'#eeeee9' if j<20*value//goal else '#414140')
+        t(x,y+91,'UNLOCKED' if won else 'LOCKED',14,'#c4c4bf')
+        t(x+298,y+91,f'{min(100,100*value//goal)} XP',14,a='end')
+    return q.finish()
+
+def evolution(stats,history):
+    days,counts,profile,metrics,languages,total,_,snapshot,activity=stats
+    mix=history['mix']
+    today=days[-1].isoformat()
+    for d in list(mix):
+        if d[:7]==today[:7]:
+            del mix[d]
+    mix[today]=dict(languages)
+    recent=sorted(mix)[-6:]
+    q=Panel(436,'Language share by snapshot and commit milestones')
+    t=q.label
+    t(28,39,'$ language-history',20,weight=700)
+    t(1052,39,'SHARE OF ESTIMATED SOURCE BYTES',15,'#b6b6b2','end')
+    q.path('M28 58H1052 M28 309H1052')
+    columns=[x for x,n in languages.most_common(4)]+['Other']
+    for i,k in enumerate(columns):
+        x=467+i*131
+        t(x,86,k[:12],15,'#b6b6b2','middle')
+    for j,d in enumerate(recent):
+        row=mix[d]
+        y=115+33*j
+        t(28,y,date.fromisoformat(d).strftime('%b %Y'),16)
+        left=137
+        values=[row.get(k,0) for k in columns[:-1]]
+        values.append(sum(row.values())-sum(values))
+        for i,v in enumerate(values):
+            fraction=v/max(1,sum(row.values()))
+            q.bar(left,y-12,245*fraction,13,['#f8f8f3','#b4b4b1','#898989','#626262','#404040'][i])
+            left+=245*fraction
+            t(467+i*131,y,f'{fraction:.1%}',16,a='middle')
+    t(28,342,'COMMIT MILESTONES  /  365 DAYS',16,'#b6b6b2')
+    milestones=[]
+    running=0
+    for day,n in zip(days,counts):
+        for mark in [1,100,250,500,750,1000,1500,2000,3000,5000,10000]:
+            if running<mark<=running+n:milestones.append((mark,day))
+        running+=n
+    for i,(mark,when) in enumerate(milestones[-5:]):
+        x=28+i*210
+        t(x,381,f'#{mark:,}',21,weight=700)
+        t(x,408,when.strftime('%d %b %Y'),15,'#b6b6b2')
+    return q.finish()
+
+def publish_assets(outputs):
+    allowed={'dashboard.svg','stack.svg','activity.svg','history.json','evolution.svg','achievements.svg'}
+    if not set(outputs).issubset(allowed):
         raise ValueError('Unexpected asset')
-    current = next((entry['sha'] for entry in read(f'{ASSETS}?ref=main') if entry['name']==filename),None)
-    if current == hashlib.sha1(b'blob '+str(len(svg)).encode()+b'\0'+svg).hexdigest():
+    head=read(f'repos/{REPO}/branches/main')['commit']['sha']
+    current={e['name']:e['sha'] for e in read(f'{ASSETS}?ref={head}')}
+    changes=[]
+    for name,content in outputs.items():
+        blob=hashlib.sha1(b'blob '+str(len(content)).encode()+b'\0'+content).hexdigest()
+        if current.get(name)!=blob:
+            changes.append(dict(path='assets/'+name, contents=b64encode(content).decode()))
+    if not changes:
         return
-    body=dict(message='Refresh GitHub profile statistics', branch='main', content=b64encode(svg).decode())
-    if current:
-        body['sha']=current
-    data=api(f'{ASSETS}/{filename}',body,'PUT')
-    print('Updated',filename,data['commit']['sha'])
+    query="""mutation($input: CreateCommitOnBranchInput!) {
+      createCommitOnBranch(input:$input) {commit {oid}}
+    }"""
+    v=dict(branch=dict(repositoryNameWithOwner=REPO,branchName='main'),
+           message=dict(headline='Update the public activity and achievement cards'),
+           expectedHeadOid=head,fileChanges=dict(additions=changes))
+    api('graphql',dict(query=query,variables={'input':v}))
+    print('Published',len(changes),'updated assets')
 
 if __name__ == '__main__':
     if sys.argv[1:] == ['--private-summary']:
         refresh_private(datetime.now(timezone.utc))
         sys.exit(0)
     assert os.environ['GITHUB_REPOSITORY']==REPO
-    stats, stack = collect(datetime.now(timezone.utc).replace(microsecond=0))
-    publish('dashboard.svg',render(*stats))
+    stats,stack,public,private,repos=collect(datetime.now(timezone.utc).replace(microsecond=0))
+    outputs={'dashboard.svg':render(*stats)}
     if stack:
-        publish('stack.svg',render_stack(stack))
+        outputs['stack.svg']=render_stack(stack)
+    if 'hours' in private:
+        from base64 import b64decode
+        history=json.loads(b64decode(read(f'{ASSETS}/history.json?ref=main')['content']))
+        outputs['achievements.svg']=badges(stats,public,private,history)
+        outputs['evolution.svg']=evolution(stats,history)
+        outputs['history.json']=(json.dumps(history,sort_keys=True,indent=2)+'\n').encode()
+        outputs['activity.svg']=breakdown(stats,public,private,public_diff(repos,stats[0][0]))
+    publish_assets(outputs)

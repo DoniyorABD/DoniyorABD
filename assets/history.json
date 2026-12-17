@@ -1,0 +1,64 @@
+{
+  "mix": {
+    "2026-06-30": {
+      "Python": 57679,
+      "HTML": 53123,
+      "JavaScript": 3616,
+      "CSS": 21115,
+      "TypeScript": 313590
+    },
+    "2026-08-31": {
+      "Python": 115053,
+      "CSS": 26795,
+      "HTML": 54249,
+      "JavaScript": 3616,
+      "TypeScript": 1533984
+    },
+    "2026-09-30": {
+      "Python": 1842172,
+      "HTML": 90991,
+      "JavaScript": 3616,
+      "CSS": 26795,
+      "TypeScript": 1557150
+    },
+    "2026-10-31": {
+      "Python": 5281030,
+      "CSS": 554502,
+      "HTML": 64372,
+      "JavaScript": 1718739,
+      "TypeScript": 3368527,
+      "Kotlin": 265,
+      "Dart": 457680,
+      "Shell": 9433,
+      "SQL": 130322,
+      "Swift": 2536,
+      "C/C++": 6648,
+      "C++": 20789
+    },
+    "2026-11-30": {
+      "Python": 8037247,
+      "HTML": 64567,
+      "JavaScript": 1818081,
+      "CSS": 602331,
+      "TypeScript": 6125590,
+      "Kotlin": 311,
+      "Dart": 457738,
+      "Shell": 76793,
+      "SQL": 210347,
+      "Swift": 2605,
+      "C/C++": 6675,
+      "C++": 20884,
+      "Go": 219747,
+      "PowerShell": 4957,
+      "Rust": 823213,
+      "C#": 108,
+      "Java": 93,
+      "C": 86,
+      "PHP": 60,
+      "Ruby": 62,
+      "Svelte": 64,
+      "Vue": 162
+    }
+  },
+  "peaks": {}
+}
