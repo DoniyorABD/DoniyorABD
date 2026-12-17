@@ -1,0 +1,24 @@
+name: Tashkent sky
+on:
+  schedule:
+    - cron: '42 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/skyline.py, .github/workflows/skyline.yml]
+permissions:
+  contents: write
+concurrency: profile-skyline
+jobs:
+  update:
+    if: github.repository == 'DoniyorABD/DoniyorABD' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Update sky only when conditions change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/contents/scripts/skyline.py?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > skyline.py
+          python3 skyline.py
