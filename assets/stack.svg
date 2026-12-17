@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="368" viewBox="0 0 1080 368">
+<title>Tech stack by number of repositories</title>
+<style>text{font-family:"Courier New","Liberation Mono",monospace}.cursor{animation:blink 1.6s steps(2) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<rect width="1080" height="368" fill="#111110"/>
+<text x="27" y="37" fill="#f6f6f3" font-weight="bold" text-anchor="start" font-size="21">$ stack --by-repo</text>
+<rect class="cursor" x="248" y="21" width="10" height="18" fill="#eee"/>
+<text x="1053" y="36" fill="#b5b5b1" font-weight="normal" text-anchor="end" font-size="16">PUBLIC + PRIVATE  /  REPO COUNT</text>
+<path d="M26 57H1054 M364 76V344 M716 76V344" stroke="#50504e" stroke-dasharray="5 5"/>
+<text x="28" y="94" fill="#b5b5b1" font-weight="bold" text-anchor="start" font-size="17">LANGUAGES</text>
+<text x="28" y="130" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Python</text>
+<rect x="193" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="202" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="211" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="220" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="229" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="238" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="247" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="256" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="265" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="274" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="283" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="292" y="119" width="6" height="11" fill="#373735"/>
+<text x="341" y="130" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">15</text>
+<text x="28" y="164" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">TypeScript</text>
+<rect x="193" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="202" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="211" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="220" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="229" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="238" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="247" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="256" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="265" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="274" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="283" y="153" width="6" height="11" fill="#373735"/>
+<rect x="292" y="153" width="6" height="11" fill="#373735"/>
+<text x="341" y="164" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">14</text>
+<text x="28" y="198" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">CSS</text>
+<rect x="193" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="202" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="211" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="220" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="229" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="238" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="247" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="256" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="265" y="187" width="6" height="11" fill="#373735"/>
+<rect x="274" y="187" width="6" height="11" fill="#373735"/>
+<rect x="283" y="187" width="6" height="11" fill="#373735"/>
+<rect x="292" y="187" width="6" height="11" fill="#373735"/>
+<text x="341" y="198" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">10</text>
+<text x="28" y="232" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">JavaScript</text>
+<rect x="193" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="202" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="211" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="220" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="229" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="238" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="247" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="256" y="221" width="6" height="11" fill="#373735"/>
+<rect x="265" y="221" width="6" height="11" fill="#373735"/>
+<rect x="274" y="221" width="6" height="11" fill="#373735"/>
+<rect x="283" y="221" width="6" height="11" fill="#373735"/>
+<rect x="292" y="221" width="6" height="11" fill="#373735"/>
+<text x="341" y="232" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">9</text>
+<text x="28" y="266" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Shell</text>
+<rect x="193" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="202" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="211" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="220" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="229" y="255" width="6" height="11" fill="#373735"/>
+<rect x="238" y="255" width="6" height="11" fill="#373735"/>
+<rect x="247" y="255" width="6" height="11" fill="#373735"/>
+<rect x="256" y="255" width="6" height="11" fill="#373735"/>
+<rect x="265" y="255" width="6" height="11" fill="#373735"/>
+<rect x="274" y="255" width="6" height="11" fill="#373735"/>
+<rect x="283" y="255" width="6" height="11" fill="#373735"/>
+<rect x="292" y="255" width="6" height="11" fill="#373735"/>
+<text x="341" y="266" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">5</text>
+<text x="28" y="300" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">SQL</text>
+<rect x="193" y="289" width="6" height="11" fill="#dededb"/>
+<rect x="202" y="289" width="6" height="11" fill="#dededb"/>
+<rect x="211" y="289" width="6" height="11" fill="#dededb"/>
+<rect x="220" y="289" width="6" height="11" fill="#373735"/>
+<rect x="229" y="289" width="6" height="11" fill="#373735"/>
+<rect x="238" y="289" width="6" height="11" fill="#373735"/>
+<rect x="247" y="289" width="6" height="11" fill="#373735"/>
+<rect x="256" y="289" width="6" height="11" fill="#373735"/>
+<rect x="265" y="289" width="6" height="11" fill="#373735"/>
+<rect x="274" y="289" width="6" height="11" fill="#373735"/>
+<rect x="283" y="289" width="6" height="11" fill="#373735"/>
+<rect x="292" y="289" width="6" height="11" fill="#373735"/>
+<text x="341" y="300" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">4</text>
+<text x="28" y="334" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">HTML</text>
+<rect x="193" y="323" width="6" height="11" fill="#dededb"/>
+<rect x="202" y="323" width="6" height="11" fill="#dededb"/>
+<rect x="211" y="323" width="6" height="11" fill="#373735"/>
+<rect x="220" y="323" width="6" height="11" fill="#373735"/>
+<rect x="229" y="323" width="6" height="11" fill="#373735"/>
+<rect x="238" y="323" width="6" height="11" fill="#373735"/>
+<rect x="247" y="323" width="6" height="11" fill="#373735"/>
+<rect x="256" y="323" width="6" height="11" fill="#373735"/>
+<rect x="265" y="323" width="6" height="11" fill="#373735"/>
+<rect x="274" y="323" width="6" height="11" fill="#373735"/>
+<rect x="283" y="323" width="6" height="11" fill="#373735"/>
+<rect x="292" y="323" width="6" height="11" fill="#373735"/>
+<text x="341" y="334" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">3</text>
+<text x="380" y="94" fill="#b5b5b1" font-weight="bold" text-anchor="start" font-size="17">WEB + BUILD</text>
+<text x="380" y="130" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Next.js</text>
+<rect x="545" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="554" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="563" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="572" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="581" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="590" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="599" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="608" y="119" width="6" height="11" fill="#373735"/>
+<rect x="617" y="119" width="6" height="11" fill="#373735"/>
+<rect x="626" y="119" width="6" height="11" fill="#373735"/>
+<rect x="635" y="119" width="6" height="11" fill="#373735"/>
+<rect x="644" y="119" width="6" height="11" fill="#373735"/>
+<text x="693" y="130" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">9</text>
+<text x="380" y="164" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Vite</text>
+<rect x="545" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="554" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="563" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="572" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="581" y="153" width="6" height="11" fill="#373735"/>
+<rect x="590" y="153" width="6" height="11" fill="#373735"/>
+<rect x="599" y="153" width="6" height="11" fill="#373735"/>
+<rect x="608" y="153" width="6" height="11" fill="#373735"/>
+<rect x="617" y="153" width="6" height="11" fill="#373735"/>
+<rect x="626" y="153" width="6" height="11" fill="#373735"/>
+<rect x="635" y="153" width="6" height="11" fill="#373735"/>
+<rect x="644" y="153" width="6" height="11" fill="#373735"/>
+<text x="693" y="164" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">6</text>
+<text x="380" y="198" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Alembic</text>
+<rect x="545" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="554" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="563" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="572" y="187" width="6" height="11" fill="#373735"/>
+<rect x="581" y="187" width="6" height="11" fill="#373735"/>
+<rect x="590" y="187" width="6" height="11" fill="#373735"/>
+<rect x="599" y="187" width="6" height="11" fill="#373735"/>
+<rect x="608" y="187" width="6" height="11" fill="#373735"/>
+<rect x="617" y="187" width="6" height="11" fill="#373735"/>
+<rect x="626" y="187" width="6" height="11" fill="#373735"/>
+<rect x="635" y="187" width="6" height="11" fill="#373735"/>
+<rect x="644" y="187" width="6" height="11" fill="#373735"/>
+<text x="693" y="198" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">4</text>
+<text x="380" y="232" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Tailwind CSS</text>
+<rect x="545" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="554" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="563" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="572" y="221" width="6" height="11" fill="#373735"/>
+<rect x="581" y="221" width="6" height="11" fill="#373735"/>
+<rect x="590" y="221" width="6" height="11" fill="#373735"/>
+<rect x="599" y="221" width="6" height="11" fill="#373735"/>
+<rect x="608" y="221" width="6" height="11" fill="#373735"/>
+<rect x="617" y="221" width="6" height="11" fill="#373735"/>
+<rect x="626" y="221" width="6" height="11" fill="#373735"/>
+<rect x="635" y="221" width="6" height="11" fill="#373735"/>
+<rect x="644" y="221" width="6" height="11" fill="#373735"/>
+<text x="693" y="232" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">4</text>
+<text x="380" y="266" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Payload CMS</text>
+<rect x="545" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="554" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="563" y="255" width="6" height="11" fill="#373735"/>
+<rect x="572" y="255" width="6" height="11" fill="#373735"/>
+<rect x="581" y="255" width="6" height="11" fill="#373735"/>
+<rect x="590" y="255" width="6" height="11" fill="#373735"/>
+<rect x="599" y="255" width="6" height="11" fill="#373735"/>
+<rect x="608" y="255" width="6" height="11" fill="#373735"/>
+<rect x="617" y="255" width="6" height="11" fill="#373735"/>
+<rect x="626" y="255" width="6" height="11" fill="#373735"/>
+<rect x="635" y="255" width="6" height="11" fill="#373735"/>
+<rect x="644" y="255" width="6" height="11" fill="#373735"/>
+<text x="693" y="266" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">3</text>
+<text x="380" y="300" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Cargo</text>
+<rect x="545" y="289" width="6" height="11" fill="#dededb"/>
+<rect x="554" y="289" width="6" height="11" fill="#373735"/>
+<rect x="563" y="289" width="6" height="11" fill="#373735"/>
+<rect x="572" y="289" width="6" height="11" fill="#373735"/>
+<rect x="581" y="289" width="6" height="11" fill="#373735"/>
+<rect x="590" y="289" width="6" height="11" fill="#373735"/>
+<rect x="599" y="289" width="6" height="11" fill="#373735"/>
+<rect x="608" y="289" width="6" height="11" fill="#373735"/>
+<rect x="617" y="289" width="6" height="11" fill="#373735"/>
+<rect x="626" y="289" width="6" height="11" fill="#373735"/>
+<rect x="635" y="289" width="6" height="11" fill="#373735"/>
+<rect x="644" y="289" width="6" height="11" fill="#373735"/>
+<text x="693" y="300" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">1</text>
+<text x="732" y="94" fill="#b5b5b1" font-weight="bold" text-anchor="start" font-size="17">TEST + DEPLOY</text>
+<text x="732" y="130" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Docker</text>
+<rect x="897" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="906" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="915" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="924" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="933" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="942" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="951" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="960" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="969" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="978" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="987" y="119" width="6" height="11" fill="#dededb"/>
+<rect x="996" y="119" width="6" height="11" fill="#dededb"/>
+<text x="1045" y="130" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">16</text>
+<text x="732" y="164" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">GitHub Actions</text>
+<rect x="897" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="906" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="915" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="924" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="933" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="942" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="951" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="960" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="969" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="978" y="153" width="6" height="11" fill="#dededb"/>
+<rect x="987" y="153" width="6" height="11" fill="#373735"/>
+<rect x="996" y="153" width="6" height="11" fill="#373735"/>
+<text x="1045" y="164" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">14</text>
+<text x="732" y="198" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Vitest</text>
+<rect x="897" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="906" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="915" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="924" y="187" width="6" height="11" fill="#dededb"/>
+<rect x="933" y="187" width="6" height="11" fill="#373735"/>
+<rect x="942" y="187" width="6" height="11" fill="#373735"/>
+<rect x="951" y="187" width="6" height="11" fill="#373735"/>
+<rect x="960" y="187" width="6" height="11" fill="#373735"/>
+<rect x="969" y="187" width="6" height="11" fill="#373735"/>
+<rect x="978" y="187" width="6" height="11" fill="#373735"/>
+<rect x="987" y="187" width="6" height="11" fill="#373735"/>
+<rect x="996" y="187" width="6" height="11" fill="#373735"/>
+<text x="1045" y="198" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">6</text>
+<text x="732" y="232" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">pytest</text>
+<rect x="897" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="906" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="915" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="924" y="221" width="6" height="11" fill="#dededb"/>
+<rect x="933" y="221" width="6" height="11" fill="#373735"/>
+<rect x="942" y="221" width="6" height="11" fill="#373735"/>
+<rect x="951" y="221" width="6" height="11" fill="#373735"/>
+<rect x="960" y="221" width="6" height="11" fill="#373735"/>
+<rect x="969" y="221" width="6" height="11" fill="#373735"/>
+<rect x="978" y="221" width="6" height="11" fill="#373735"/>
+<rect x="987" y="221" width="6" height="11" fill="#373735"/>
+<rect x="996" y="221" width="6" height="11" fill="#373735"/>
+<text x="1045" y="232" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">6</text>
+<text x="732" y="266" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Playwright</text>
+<rect x="897" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="906" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="915" y="255" width="6" height="11" fill="#dededb"/>
+<rect x="924" y="255" width="6" height="11" fill="#373735"/>
+<rect x="933" y="255" width="6" height="11" fill="#373735"/>
+<rect x="942" y="255" width="6" height="11" fill="#373735"/>
+<rect x="951" y="255" width="6" height="11" fill="#373735"/>
+<rect x="960" y="255" width="6" height="11" fill="#373735"/>
+<rect x="969" y="255" width="6" height="11" fill="#373735"/>
+<rect x="978" y="255" width="6" height="11" fill="#373735"/>
+<rect x="987" y="255" width="6" height="11" fill="#373735"/>
+<rect x="996" y="255" width="6" height="11" fill="#373735"/>
+<text x="1045" y="266" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">4</text>
+<text x="732" y="300" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Jenkins</text>
+<rect x="897" y="289" width="6" height="11" fill="#dededb"/>
+<rect x="906" y="289" width="6" height="11" fill="#dededb"/>
+<rect x="915" y="289" width="6" height="11" fill="#373735"/>
+<rect x="924" y="289" width="6" height="11" fill="#373735"/>
+<rect x="933" y="289" width="6" height="11" fill="#373735"/>
+<rect x="942" y="289" width="6" height="11" fill="#373735"/>
+<rect x="951" y="289" width="6" height="11" fill="#373735"/>
+<rect x="960" y="289" width="6" height="11" fill="#373735"/>
+<rect x="969" y="289" width="6" height="11" fill="#373735"/>
+<rect x="978" y="289" width="6" height="11" fill="#373735"/>
+<rect x="987" y="289" width="6" height="11" fill="#373735"/>
+<rect x="996" y="289" width="6" height="11" fill="#373735"/>
+<text x="1045" y="300" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">2</text>
+<text x="732" y="334" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Nginx</text>
+<rect x="897" y="323" width="6" height="11" fill="#dededb"/>
+<rect x="906" y="323" width="6" height="11" fill="#dededb"/>
+<rect x="915" y="323" width="6" height="11" fill="#373735"/>
+<rect x="924" y="323" width="6" height="11" fill="#373735"/>
+<rect x="933" y="323" width="6" height="11" fill="#373735"/>
+<rect x="942" y="323" width="6" height="11" fill="#373735"/>
+<rect x="951" y="323" width="6" height="11" fill="#373735"/>
+<rect x="960" y="323" width="6" height="11" fill="#373735"/>
+<rect x="969" y="323" width="6" height="11" fill="#373735"/>
+<rect x="978" y="323" width="6" height="11" fill="#373735"/>
+<rect x="987" y="323" width="6" height="11" fill="#373735"/>
+<rect x="996" y="323" width="6" height="11" fill="#373735"/>
+<text x="1045" y="334" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">2</text>
+</svg>

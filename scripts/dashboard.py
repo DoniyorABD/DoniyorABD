@@ -15,7 +15,7 @@ import subprocess
 
 LOGIN = "DoniyorABD"
 REPO = f"{LOGIN}/{LOGIN}"
-CARD = f"repos/{REPO}/contents/assets/dashboard.svg"
+ASSETS = f"repos/{REPO}/contents/assets"
 
 def api(path, payload=None, method='POST'):
     cmd = ['gh', 'api', path]
@@ -92,8 +92,27 @@ def pages(path):
             return
     raise RuntimeError('Pagination incomplete')
 
+STACK_RULES = {
+    "Next.js": r"(^|/)next\.config\.[cm]?[jt]s$",
+    "Vite": r"(^|/)vite\.config\.[cm]?[jt]s$",
+    "Tailwind CSS": r"(^|/)tailwind\.config\.[cm]?[jt]s$",
+    "Payload CMS": r"(^|/)payload\.config\.[jt]s$",
+    "Alembic": r"(^|/)alembic\.ini$",
+    "Cargo": r"(^|/)cargo\.toml$",
+    "Docker": r"(^|/)(dockerfile([.-].*)?|(docker-)?compose([.-].*)?\.ya?ml)$",
+    "GitHub Actions": r"^\.github/workflows/[^/]+\.ya?ml$",
+    "Jenkins": r"(^|/)jenkinsfile([.-].*)?$",
+    "Nginx": r"(^|/)nginx\.conf$",
+    "Playwright": r"(^|/)playwright\.config\.[cm]?[jt]s$",
+    "Vitest": r"(^|/)vitest\.config\.[cm]?[jt]s$",
+    "pytest": r"(^|/)(pytest\.ini|conftest\.py)$",
+    "Prisma": r"(^|/)schema\.prisma$",
+    "Nuxt": r"(^|/)nuxt\.config\.[cm]?[jt]s$"
+}
+STACK_LABELS = set(EXTENSIONS.values()) | set(STACK_RULES)
+
 def summarize(repos, start, end):
-    result = dict(as_of=end, repositories=0, stars=0, bytes=Counter())
+    result = dict(as_of=end, repositories=0, stars=0, bytes=Counter(), stack=Counter())
     result.update({key:Counter() for key in DATE_KEYS})
     for repo in repos:
         result['repositories'] += 1
@@ -107,15 +126,20 @@ def summarize(repos, start, end):
             tree = read(f'{endpoint}/git/trees/{ref}?recursive=1')
             if tree['truncated']:
                 raise RuntimeError('Incomplete file metadata')
+            found, sizes = set(), Counter()
             for entry in tree['tree']:
                 if entry['type'] != 'blob' or not entry.get('size'):
                     continue
                 path = entry['path'].lower()
                 if SKIP.intersection(path.split('/')) or re.search(r'\.(min|generated|bundle|g|freezed)\.[^.]+$',path):
                     continue
+                found.update(tool for tool, pattern in STACK_RULES.items() if re.search(pattern, path))
                 lang = EXTENSIONS.get(path.rsplit('.',1)[-1])
                 if lang:
                     result['bytes'][lang] += entry['size']
+                    sizes[lang] += entry['size']
+            found.update(lang for lang, size in sizes.items() if size >= 4096)
+            result['stack'].update(found)
         latest = ''
         for commit in pages(f'{endpoint}/commits?author={LOGIN}&since={start}T00:00:00Z'):
             if (commit.get('author') or {}).get('login') != LOGIN:
@@ -129,7 +153,7 @@ def summarize(repos, start, end):
     return result
 
 def validate(data):
-    if set(data) != {'as_of','repositories','stars','bytes',*DATE_KEYS}:
+    if set(data) - {'stack'} != {'as_of','repositories','stars','bytes',*DATE_KEYS}:
         raise ValueError('Unexpected fields')
     def check_number(value):
         if type(value) is not int or value < 0:
@@ -144,6 +168,10 @@ def validate(data):
         if lang not in EXTENSIONS.values():
             raise ValueError('Unknown language')
         check_number(size)
+    for tool, count in data.get('stack', {}).items():
+        check_number(count)
+        if tool not in STACK_LABELS or count > data['repositories']:
+            raise ValueError('Invalid stack count')
     for key in DATE_KEYS:
         for day,count in data[key].items():
             check_day(day)
@@ -212,7 +240,8 @@ def collect(now):
     activity = [('Pull requests',a['totalPullRequestContributions']+count(private,'pulls')),
                 ('Issues',a['totalIssueContributions']+count(private,'issues')),
                 ('Reviews',a['totalPullRequestReviewContributions']+count(private,'reviews'))]
-    return days,counts,profile,metrics,languages,sum(languages.values()),user['id'],private['as_of'],activity
+    stack = public['stack'] + Counter(private['stack']) if private.get('stack') else None
+    return (days,counts,profile,metrics,languages,sum(languages.values()),user['id'],private['as_of'],activity), stack
 
 def streaks(counts):
     # Keep an unbroken streak through yesterday until today has ended.
@@ -346,20 +375,60 @@ def render(days, counts, profile, metrics, languages, total_size, user_id, snaps
     ElementTree.fromstring(svg)
     return svg
 
-def publish(svg):
-    # Never replace a concurrent change or write anything except the dashboard asset.
-    names = subprocess.check_output(['gh','api',f'repos/{REPO}/contents/assets?ref=main','--jq','.[] | select(.name=="dashboard.svg") | .sha']).decode().strip()
-    if names == hashlib.sha1(b'blob '+str(len(svg)).encode()+b'\0'+svg).hexdigest():
+def render_stack(stack):
+    """Render aggregate counts only. All labels come from the fixed catalog."""
+    groups = [
+        ('LANGUAGES', sorted(set(EXTENSIONS.values()))),
+        ('WEB + BUILD', ['Next.js','Vite','Tailwind CSS','Payload CMS','Alembic','Cargo','Prisma','Nuxt']),
+        ('TEST + DEPLOY', ['Docker','GitHub Actions','Jenkins','Nginx','Playwright','Vitest','pytest']),
+    ]
+    out = ['<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="368" viewBox="0 0 1080 368">',
+           '<title>Tech stack by number of repositories</title>',
+           '<style>text{font-family:"Courier New","Liberation Mono",monospace}.cursor{animation:blink 1.6s steps(2) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>',
+           '<rect width="1080" height="368" fill="#111110"/>']
+    def label(x,y,s,size=17,shade='#f6f6f3',anchor='start',weight='normal'):
+        out.append(f'<text x="{x}" y="{y}" fill="{shade}" font-weight="{weight}" text-anchor="{anchor}" font-size="{size}">{escape(str(s))}</text>')
+    label(27,37,'$ stack --by-repo',21,weight='bold')
+    out.append('<rect class="cursor" x="248" y="21" width="10" height="18" fill="#eee"/>')
+    label(1053,36,'PUBLIC + PRIVATE  /  REPO COUNT',16,'#b5b5b1','end')
+    out.append('<path d="M26 57H1054 M364 76V344 M716 76V344" stroke="#50504e" stroke-dasharray="5 5"/>')
+    peak = max([1,*stack.values()])
+    for col,(title,names) in enumerate(groups):
+        x=28+352*col
+        label(x,94,title,17,'#b5b5b1',weight='bold')
+        rows=sorted((n for n in names if stack.get(n)),key=lambda n:(-stack[n],n))[:7]
+        for i,name in enumerate(rows):
+            y=130+34*i
+            label(x,y,name,18)
+            value=stack[name]
+            n=max(1,round(12*value/peak))
+            for k in range(12):
+                color='#dededb' if k<n else '#373735'
+                out.append(f'<rect x="{x+165+k*9}" y="{y-11}" width="6" height="11" fill="{color}"/>')
+            label(x+313,y,value,18,anchor='end',weight='bold')
+    out.append('</svg>')
+    svg='\n'.join(out).encode()
+    ElementTree.fromstring(svg)
+    return svg
+
+def publish(filename, svg):
+    if filename not in ('dashboard.svg', 'stack.svg'):
+        raise ValueError('Unexpected asset')
+    current = next((entry['sha'] for entry in read(f'{ASSETS}?ref=main') if entry['name']==filename),None)
+    if current == hashlib.sha1(b'blob '+str(len(svg)).encode()+b'\0'+svg).hexdigest():
         return
     body=dict(message='Refresh GitHub profile statistics', branch='main', content=b64encode(svg).decode())
-    if names:
-        body['sha']=names
-    data=api(CARD,body,'PUT')
-    print('Updated dashboard',data['commit']['sha'])
+    if current:
+        body['sha']=current
+    data=api(f'{ASSETS}/{filename}',body,'PUT')
+    print('Updated',filename,data['commit']['sha'])
 
 if __name__ == '__main__':
     if sys.argv[1:] == ['--private-summary']:
         refresh_private(datetime.now(timezone.utc))
         sys.exit(0)
     assert os.environ['GITHUB_REPOSITORY']==REPO
-    publish(render(*collect(datetime.now(timezone.utc).replace(microsecond=0))))
+    stats, stack = collect(datetime.now(timezone.utc).replace(microsecond=0))
+    publish('dashboard.svg',render(*stats))
+    if stack:
+        publish('stack.svg',render_stack(stack))
