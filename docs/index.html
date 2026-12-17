@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e11">
+<meta name="description" content="Four short games by Doniyor Abduxakimov. Route a train, hit signals, trade a fictional market and recover a midnight release.">
+<title>Tashkent Night Arcade</title>
+<link rel="stylesheet" href="arcade.css">
+</head>
+<body>
+<header><a class="brand" href="#night" aria-label="Tashkent Night Arcade home"><svg width="40" height="34" viewBox="0 0 40 34" aria-hidden="true"><path fill="currentColor" d="M6 0h28v5h6v21h-6v5h-6v-6H12v6H6v-5H0V5h6z"/><path fill="#101316" d="M6 7h11v10H6zm17 0h11v10H23zM9 20h22v2H9z"/></svg><span>TASHKENT<br>NIGHT ARCADE</span></a><div class="right"><button id="sound" aria-pressed="false">Sound off</button><a class="profile" href="https://github.com/DoniyorABD">DoniyorABD ↗</a></div></header>
+<nav id="nav" aria-label="Games"></nav>
+<main id="cabinet">
+<div class="heading"><div><h1 id="title"></h1><p id="desc"></p></div><div class="actions"><button id="pause" hidden>Pause</button><button id="restart">↻ Restart</button></div></div>
+<div id="hud"></div>
+<section id="stage" aria-label="Game board"></section>
+<div id="notice" role="status"></div>
+<div id="controls"></div>
+</main>
+<footer><span id="record"></span><span id="help"></span></footer>
+<noscript>Enable JavaScript to play these four games.</noscript>
+<script src="arcade.js"></script>
+</body>
+</html>
