@@ -1,5 +1,7 @@
 ![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. An ASCII train passes the TV Tower under a full moon.](assets/tashkent.svg)
 
+![GitHub dashboard for DoniyorABD. Public repositories, followers, stars, contributions, streaks, activity and programming languages. Updated daily.](assets/dashboard.svg)
+
 I build software for finance and operations teams. When two reports disagree, I want to know **which rows explain the difference**. Try a three-round version of that problem below.
 
 [![Play The Missing Units. Two reports disagree. Find out why in three rounds.](assets/quest.svg)](https://github.com/DoniyorABD/DoniyorABD/blob/main/quest/01.md)
@@ -19,5 +21,9 @@ I build software for finance and operations teams. When two reports disagree, I 
 | Repository analytics | Compares how different tools count lines of code | Rust, TypeScript, Next.js |
 
 I deploy applications with Docker, Linux, Coolify and GitHub Actions.
+
+**About the dashboard** · [Daily refresh](https://github.com/DoniyorABD/DoniyorABD/actions/workflows/dashboard.yml) · [Source](https://github.com/DoniyorABD/DoniyorABD/blob/main/scripts/dashboard.py)
+
+The charts use public GitHub data. Streaks cover the last 365 UTC days and stay current through yesterday if today is still quiet. Language shares measure code bytes in my public projects, excluding forks and this profile.
 
 </details>
