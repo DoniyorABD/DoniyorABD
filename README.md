@@ -1,30 +1,23 @@
-# Doniyor Abduxakimov
+![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. A train passes the TV Tower at sunset.](assets/tashkent.svg)
 
-**Financial specialist & software engineer** · Tashkent, Uzbekistan
+I build software for finance and operations teams. When two reports disagree, I want to know **which rows explain the difference**. Try a three-round version of that problem below.
 
-I build tools for finance and operations teams. My work often starts with a question I’ve had to answer myself. Why do two reports show different stock levels? Which prices changed overnight? I write software that traces those differences back to the source.
+[![Play The Missing Units. Two reports disagree. Find out why in three rounds.](assets/quest.svg)](https://github.com/DoniyorABD/DoniyorABD/blob/main/quest/01.md)
 
-## Open source
+[![SmartUp API Skill • An open-source Python toolkit for offline ERP API search in Uzbek, Russian and English](assets/smartup.svg)](https://github.com/DoniyorABD/smartup-api-skill)
 
-### [SmartUp API Skill](https://github.com/DoniyorABD/smartup-api-skill)
+[![Latest SmartUp commit](https://img.shields.io/github/last-commit/DoniyorABD/smartup-api-skill?style=flat-square&label=SmartUp%20%E2%80%A2%20last%20commit&labelColor=142338&color=62dfcd)](https://github.com/DoniyorABD/smartup-api-skill/commits/main/)  [Quick start](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/developer-quickstart.md) · [API catalog](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/api-index.md) · [14 integration recipes](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/recipes/README.md)
 
-An independent toolkit for developers and AI agents working with SmartUp ERP. It lets you search API documentation in **Uzbek, Russian and English** without credentials or a live ERP connection.
+<details>
+<summary><b>Behind the scenes</b> · What I build and the tools I use</summary>
 
-For example, search for `заказ` (order) and filter the results to read operations. The toolkit shows the matching API contracts so you can check the required fields before writing an integration.
+| Project | What it does | Tools |
+| --- | --- | --- |
+| Inventory reconciliation | Explains why stock on hand differs from stock available for sale | Python, SQL, Pandas |
+| Regional price alerts | Tracks price changes and sends Telegram notifications | Python, PostgreSQL |
+| Business intelligence | Lets teams drill into reports and check totals against source data | Power BI, DAX, Python |
+| Repository analytics | Compares how different tools count lines of code | Rust, TypeScript, Next.js |
 
-[Quick start](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/developer-quickstart.md) · [API catalog](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/api-index.md) · [Integration recipes](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/recipes/README.md)
+I deploy applications with Docker, Linux, Coolify and GitHub Actions.
 
-## Other work
-
-| Area | What I build |
-| --- | --- |
-| Inventory reconciliation | Checks that explain the gap between physical stock and quantities available for sale |
-| Price monitoring | Tools that track regional price changes and send alerts through Telegram |
-| Business intelligence | Self-hosted dashboards with filters, drill-downs and checks against source reports |
-| Developer tools | Browser extensions and repository analytics that compare how different tools count code |
-
-## Tools I use
-
-**Data & reporting** · Python, SQL, PostgreSQL, Pandas, Power BI, DAX  
-**Applications** · FastAPI, Rust, TypeScript, Next.js  
-**Infrastructure** · Docker, Linux, Coolify, GitHub Actions
+</details>
