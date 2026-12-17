@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="380" viewBox="0 0 1080 380">
+<title>Achievements and high scores</title>
+<style>text{font-family:'Courier New','Liberation Mono',monospace}</style>
+<rect width="1080" height="380" fill="#111110"/>
+<text x="28.0" y="39.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="21">$ achievements</text>
+<text x="1052.0" y="39.0" fill="#eeeeeb" text-anchor="end" font-weight="500" font-size="17">LEVEL 05   /   463 XP   /   2 OF 6 UNLOCKED</text>
+<path d="M26 60H1054 M369 78V356 M713 78V356 M28 211H1052" stroke="#464644" fill="none" stroke-width="1"/>
+<text x="30.0" y="101.0" fill="#fbfbf5" text-anchor="start" font-weight="700" font-size="21">[*] Polyglot</text>
+<text x="30.0" y="135.0" fill="#bfbfba" text-anchor="start" font-weight="500" font-size="16">13 / 10 languages</text>
+<rect x="30.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="45.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="60.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="75.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="90.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="105.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="120.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="135.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="150.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="165.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="180.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="195.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="210.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="225.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="240.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="255.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="270.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="285.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="300.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="315.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<text x="30.0" y="192.0" fill="#c4c4bf" text-anchor="start" font-weight="500" font-size="14">UNLOCKED</text>
+<text x="328.0" y="192.0" fill="#eeeeeb" text-anchor="end" font-weight="500" font-size="14">100 XP</text>
+<text x="374.0" y="101.0" fill="#fbfbf5" text-anchor="start" font-weight="700" font-size="21">[*] Architect</text>
+<text x="374.0" y="135.0" fill="#bfbfba" text-anchor="start" font-weight="500" font-size="16">26 / 25 repos</text>
+<rect x="374.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="389.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="404.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="419.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="434.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="449.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="464.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="479.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="494.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="509.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="524.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="539.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="554.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="569.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="584.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="599.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="614.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="629.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="644.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="659.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<text x="374.0" y="192.0" fill="#c4c4bf" text-anchor="start" font-weight="500" font-size="14">UNLOCKED</text>
+<text x="672.0" y="192.0" fill="#eeeeeb" text-anchor="end" font-weight="500" font-size="14">100 XP</text>
+<text x="718.0" y="101.0" fill="#c3c3be" text-anchor="start" font-weight="700" font-size="21">[ ] Marathon</text>
+<text x="718.0" y="135.0" fill="#bfbfba" text-anchor="start" font-weight="500" font-size="16">13 / 30 days in a row</text>
+<rect x="718.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="733.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="748.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="763.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="778.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="793.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="808.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="823.0" y="155.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="838.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="853.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="868.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="883.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="898.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="913.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="928.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="943.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="958.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="973.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="988.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="1003.0" y="155.0" width="12.0" height="10.0" fill="#414140"/>
+<text x="718.0" y="192.0" fill="#c4c4bf" text-anchor="start" font-weight="500" font-size="14">LOCKED</text>
+<text x="1016.0" y="192.0" fill="#eeeeeb" text-anchor="end" font-weight="500" font-size="14">43 XP</text>
+<text x="30.0" y="249.0" fill="#c3c3be" text-anchor="start" font-weight="700" font-size="21">[ ] Night Owl</text>
+<text x="30.0" y="283.0" fill="#bfbfba" text-anchor="start" font-weight="500" font-size="16">40 / 100 night commits</text>
+<rect x="30.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="45.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="60.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="75.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="90.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="105.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="120.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="135.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="150.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="165.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="180.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="195.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="210.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="225.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="240.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="255.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="270.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="285.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="300.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="315.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<text x="30.0" y="340.0" fill="#c4c4bf" text-anchor="start" font-weight="500" font-size="14">LOCKED</text>
+<text x="328.0" y="340.0" fill="#eeeeeb" text-anchor="end" font-weight="500" font-size="14">40 XP</text>
+<text x="374.0" y="249.0" fill="#c3c3be" text-anchor="start" font-weight="700" font-size="21">[ ] Automator</text>
+<text x="374.0" y="283.0" fill="#bfbfba" text-anchor="start" font-weight="500" font-size="16">19 / 20 workflows</text>
+<rect x="374.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="389.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="404.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="419.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="434.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="449.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="464.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="479.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="494.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="509.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="524.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="539.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="554.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="569.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="584.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="599.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="614.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="629.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="644.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="659.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<text x="374.0" y="340.0" fill="#c4c4bf" text-anchor="start" font-weight="500" font-size="14">LOCKED</text>
+<text x="672.0" y="340.0" fill="#eeeeeb" text-anchor="end" font-weight="500" font-size="14">95 XP</text>
+<text x="718.0" y="249.0" fill="#c3c3be" text-anchor="start" font-weight="700" font-size="21">[ ] Centurion</text>
+<text x="718.0" y="283.0" fill="#bfbfba" text-anchor="start" font-weight="500" font-size="16">855 / 1,000 commits</text>
+<rect x="718.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="733.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="748.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="763.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="778.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="793.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="808.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="823.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="838.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="853.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="868.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="883.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="898.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="913.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="928.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="943.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="958.0" y="303.0" width="12.0" height="10.0" fill="#eeeee9"/>
+<rect x="973.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="988.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<rect x="1003.0" y="303.0" width="12.0" height="10.0" fill="#414140"/>
+<text x="718.0" y="340.0" fill="#c4c4bf" text-anchor="start" font-weight="500" font-size="14">LOCKED</text>
+<text x="1016.0" y="340.0" fill="#eeeeeb" text-anchor="end" font-weight="500" font-size="14">85 XP</text>
+</svg>
