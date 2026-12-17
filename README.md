@@ -35,7 +35,7 @@ The first challenge is a miniature version of a stock reconciliation problem. Fi
 <details>
 <summary><b>How I count activity</b></summary>
 
-The dashboard combines my public repositories with a dated summary of my private work. The [daily workflow](https://github.com/DoniyorABD/DoniyorABD/actions/workflows/dashboard.yml) refreshes public activity. Private totals update separately. Only aggregate counts and language sizes leave the private collection step.
+The [dashboard](https://github.com/DoniyorABD/DoniyorABD/actions/workflows/dashboard.yml) refreshes daily. A separate process groups private activity by day and source file sizes by language. It publishes [only aggregate statistics](https://github.com/DoniyorABD/DoniyorABD/blob/profile-metrics/data/private-summary.json). The date on the card shows the last successful private refresh.
 
 - The calendar counts commits attributed to my account on the default branches of my own non-fork repositories over 365 UTC days. The streak stays current through yesterday if today is still quiet.
 - The language chart estimates source bytes by file extension. It excludes this profile, forks and common build, dependency and generated files.

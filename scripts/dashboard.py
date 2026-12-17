@@ -186,7 +186,7 @@ def collect(now):
     from base64 import b64decode
     days = [now.date()-timedelta(days=i) for i in reversed(range(365))]
     start, end = days[0].isoformat(), days[-1].isoformat()
-    raw = read(f'repos/{REPO}/contents/{SUMMARY}?ref=main')
+    raw = read(f'repos/{REPO}/contents/{SUMMARY}?ref=profile-metrics')
     private = validate(json.loads(b64decode(raw['content'])))
     user = read(f'users/{LOGIN}')
     repos = list(pages(f'users/{LOGIN}/repos?type=owner'))
