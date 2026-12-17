@@ -1,4 +1,4 @@
-![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. A train passes the TV Tower at sunset.](assets/tashkent.svg)
+![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. An ASCII train passes the TV Tower under a full moon.](assets/tashkent.svg)
 
 I build software for finance and operations teams. When two reports disagree, I want to know **which rows explain the difference**. Try a three-round version of that problem below.
 
@@ -6,7 +6,7 @@ I build software for finance and operations teams. When two reports disagree, I 
 
 [![SmartUp API Skill • An open-source Python toolkit for offline ERP API search in Uzbek, Russian and English](assets/smartup.svg)](https://github.com/DoniyorABD/smartup-api-skill)
 
-[![Latest SmartUp commit](https://img.shields.io/github/last-commit/DoniyorABD/smartup-api-skill?style=flat-square&label=SmartUp%20%E2%80%A2%20last%20commit&labelColor=142338&color=62dfcd)](https://github.com/DoniyorABD/smartup-api-skill/commits/main/)  [Quick start](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/developer-quickstart.md) · [API catalog](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/api-index.md) · [14 integration recipes](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/recipes/README.md)
+[![Latest SmartUp commit](https://img.shields.io/github/last-commit/DoniyorABD/smartup-api-skill?style=flat-square&label=SmartUp%20%E2%80%A2%20last%20commit&labelColor=242424&color=d0d0d0)](https://github.com/DoniyorABD/smartup-api-skill/commits/main/)  [Quick start](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/developer-quickstart.md) · [API catalog](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/api-index.md) · [14 integration recipes](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/recipes/README.md)
 
 <details>
 <summary><b>Behind the scenes</b> · What I build and the tools I use</summary>
