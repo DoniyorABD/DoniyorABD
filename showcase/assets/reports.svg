@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 480 171"><title>Sales analytics</title>
+<style>text{font-family:'Courier New','Liberation Mono',monospace}.scan{animation:trace 6s linear infinite}@keyframes trace{0%{stroke-dashoffset:380}70%,100%{stroke-dashoffset:0}}.light{animation:blink 3s infinite}@keyframes blink{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="480" height="171" rx="5" fill="#111110" stroke="#474744"/>
+<text x="20" y="27" fill="#bcbcb8" font-weight="500" font-size="14" text-anchor="start">03  /  CASE STUDY</text>
+<text x="455" y="27" fill="#f6f6f2" font-weight="500" font-size="14" text-anchor="end">[ EXPLORE &gt; ]</text>
+<text x="20" y="63" fill="#f6f6f2" font-weight="700" font-size="26" text-anchor="start">Sales analytics</text>
+<text x="20" y="90" fill="#bcbcb8" font-weight="500" font-size="17" text-anchor="start">Explain a 12% sales increase</text>
+<rect x="20" y="104" width="438" height="1" fill="#414140" />
+<text x="20" y="141" fill="#f6f6f2" font-weight="700" font-size="17" text-anchor="start">+12%  NET SALES</text>
+<rect x="260" y="145" width="14" height="8" fill="#e0e0da" class="light" style="animation-delay:-0.0s"/>
+<rect x="280" y="135" width="14" height="18" fill="#e0e0da" class="light" style="animation-delay:-0.21s"/>
+<rect x="300" y="140" width="14" height="13" fill="#e0e0da" class="light" style="animation-delay:-0.42s"/>
+<rect x="320" y="130" width="14" height="23" fill="#e0e0da" class="light" style="animation-delay:-0.63s"/>
+<rect x="340" y="125" width="14" height="28" fill="#e0e0da" class="light" style="animation-delay:-0.84s"/>
+<rect x="360" y="135" width="14" height="18" fill="#e0e0da" class="light" style="animation-delay:-1.05s"/>
+<rect x="380" y="118" width="14" height="35" fill="#e0e0da" class="light" style="animation-delay:-1.26s"/>
+<rect x="400" y="127" width="14" height="26" fill="#e0e0da" class="light" style="animation-delay:-1.47s"/>
+<rect x="420" y="124" width="14" height="29" fill="#e0e0da" class="light" style="animation-delay:-1.68s"/>
+<rect x="440" y="114" width="14" height="39" fill="#e0e0da" class="light" style="animation-delay:-1.89s"/>
+</svg>

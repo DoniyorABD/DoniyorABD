@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 480 171"><title>Repository analytics</title>
+<style>text{font-family:'Courier New','Liberation Mono',monospace}.scan{animation:trace 6s linear infinite}@keyframes trace{0%{stroke-dashoffset:380}70%,100%{stroke-dashoffset:0}}.light{animation:blink 3s infinite}@keyframes blink{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="480" height="171" rx="5" fill="#111110" stroke="#474744"/>
+<text x="20" y="27" fill="#bcbcb8" font-weight="500" font-size="14" text-anchor="start">04  /  CASE STUDY</text>
+<text x="455" y="27" fill="#f6f6f2" font-weight="500" font-size="14" text-anchor="end">[ EXPLORE &gt; ]</text>
+<text x="20" y="63" fill="#f6f6f2" font-weight="700" font-size="26" text-anchor="start">Repository analytics</text>
+<text x="20" y="90" fill="#bcbcb8" font-weight="500" font-size="17" text-anchor="start">Resolve a 324-line mismatch</text>
+<rect x="20" y="104" width="438" height="1" fill="#414140" />
+<text x="20" y="141" fill="#f6f6f2" font-weight="700" font-size="17" text-anchor="start">8,244  /  7,920</text>
+<rect x="265" y="122" width="180" height="8" fill="#deded9" class="light"/>
+<rect x="265" y="140" width="173" height="8" fill="#deded9" />
+</svg>

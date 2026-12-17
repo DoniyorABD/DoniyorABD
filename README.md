@@ -1,6 +1,19 @@
-[![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. An ASCII train passes the TV Tower under a full moon.](assets/tashkent.svg)](https://doniyorabd.github.io/DoniyorABD/#night)
+[![Doniyor Abduxakimov · Financial specialist and software engineer in Tashkent, Uzbekistan. The ASCII skyline follows local daylight and weather. Play Night Line.](https://raw.githubusercontent.com/DoniyorABD/DoniyorABD/profile-metrics/assets/tashkent.svg)](https://doniyorabd.github.io/DoniyorABD/#night)
 
-![GitHub dashboard for DoniyorABD. Public and private repository totals, commits, streaks and estimated language shares. The private snapshot date appears on the card.](assets/dashboard.svg)
+<p align="right"><sub><a href="https://open-meteo.com/">Weather data by Open-Meteo</a>　<a href="https://github.com/DoniyorABD/DoniyorABD/blob/main/showcase/winter.md" title="Last train">✳</a></sub></p>
+
+[![DoniyorABD · GitHub dashboard with public and private totals, daily commits, streaks, language shares and last private refresh date.](assets/dashboard.svg)](https://github.com/DoniyorABD/DoniyorABD/blob/main/showcase/owl.md "Follow the owl")
+
+![Level, XP and achievement progress for languages, repositories, streaks, late-night commits, workflows and total commits.](assets/achievements.svg)
+
+<details>
+<summary><b>Activity trends, coding hours and language history</b></summary>
+
+![Commit growth over 30, 90 and 365 days, monthly activity, contribution radar, coding patterns in Tashkent time and public line changes.](assets/activity.svg)
+
+![Language shares over time and commit milestones for the past year.](assets/evolution.svg)
+
+</details>
 
 ## Tashkent Night Arcade
 
@@ -15,12 +28,16 @@ Pick a game. Play with your keyboard or touchscreen. High scores stay in your br
 
 ## Experience
 
-I work in finance and build software for the people who rely on the numbers.
+I work in finance and build software to explain discrepancies in stock, prices and sales. I also build developer tools to analyze codebases.
 
-- **Inventory reconciliation.** I trace differences between warehouse counts and stock available for sale, down to the batches and reservations behind each total.
-- **ERP integration.** I built a price monitor that tracks regional changes, keeps a price history and sends Telegram alerts.
-- **Business intelligence.** I build self-hosted dashboards and check their calculations against the original reports.
-- **Developer tools.** I build browser extensions and compare how different tools count lines of code in a repository.
+Open a case study to explore three linked views and the system behind them. I rebuilt these screens with fictional data to keep private projects confidential.
+
+<p align="center">
+<a href="https://github.com/DoniyorABD/DoniyorABD/blob/main/showcase/stock1.md"><img src="showcase/assets/stock.svg" width="49%" alt="Inventory reconciliation · Trace a 112-unit gap"></a>
+<a href="https://github.com/DoniyorABD/DoniyorABD/blob/main/showcase/prices1.md"><img src="showcase/assets/prices.svg" width="49%" alt="Regional price alerts · Locate a 5% price increase"></a><br>
+<a href="https://github.com/DoniyorABD/DoniyorABD/blob/main/showcase/reports1.md"><img src="showcase/assets/reports.svg" width="49%" alt="Sales analytics · Explain a 12% sales increase"></a>
+<a href="https://github.com/DoniyorABD/DoniyorABD/blob/main/showcase/analysis1.md"><img src="showcase/assets/analysis.svg" width="49%" alt="Repository analytics · Resolve a 324-line difference"></a>
+</p>
 
 ## Tech stack
 
@@ -49,6 +66,9 @@ The [dashboard](https://github.com/DoniyorABD/DoniyorABD/actions/workflows/dashb
 - The stack card counts each technology once per repository and shows up to seven per category. I count languages with at least 4 KiB of source per project and detect tools from configuration filenames. The table lists tools I use by task.
 - The language chart estimates source bytes by file extension. It excludes this profile, forks and common build, dependency and generated files.
 - Pull requests, issues and reviews combine public GitHub contribution counts with activity from my private repositories. These counts use different rules from the commit calendar.
+- Each comparison uses the preceding period of the same length. Commit milestones start at the beginning of the rolling year. I group commit times by hour and weekday in Tashkent. The radar uses a logarithmic scale.
+- The language history starts with estimates from historical file sizes at available month ends. The latest month updates daily. Additions, deletions and net lines cover public work only.
+- Each achievement keeps its highest recorded progress and awards up to 100 XP. Every 100 XP adds a level. Night Owl counts commits from 22:00 to 04:59 in Tashkent. Automator counts workflow files. Centurion counts commits over a rolling year.
 
 [Dashboard source](https://github.com/DoniyorABD/DoniyorABD/blob/main/scripts/dashboard.py)
 

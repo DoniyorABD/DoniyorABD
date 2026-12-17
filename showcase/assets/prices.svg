@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 480 171"><title>Regional price alerts</title>
+<style>text{font-family:'Courier New','Liberation Mono',monospace}.scan{animation:trace 6s linear infinite}@keyframes trace{0%{stroke-dashoffset:380}70%,100%{stroke-dashoffset:0}}.light{animation:blink 3s infinite}@keyframes blink{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="480" height="171" rx="5" fill="#111110" stroke="#474744"/>
+<text x="20" y="27" fill="#bcbcb8" font-weight="500" font-size="14" text-anchor="start">02  /  CASE STUDY</text>
+<text x="455" y="27" fill="#f6f6f2" font-weight="500" font-size="14" text-anchor="end">[ EXPLORE &gt; ]</text>
+<text x="20" y="63" fill="#f6f6f2" font-weight="700" font-size="26" text-anchor="start">Regional price alerts</text>
+<text x="20" y="90" fill="#bcbcb8" font-weight="500" font-size="17" text-anchor="start">Locate a price change</text>
+<rect x="20" y="104" width="438" height="1" fill="#414140" />
+<text x="20" y="141" fill="#f6f6f2" font-weight="700" font-size="17" text-anchor="start">24,000  /  +5%</text>
+<path d="M255 147H328V120H455" fill="none" stroke="#eee" stroke-width="3" stroke-dasharray="380" class="scan"/>
+</svg>
