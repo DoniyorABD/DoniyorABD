@@ -1,8 +1,29 @@
 ![Doniyor Abduxakimov • Financial specialist and software engineer in Tashkent, Uzbekistan. An ASCII train passes the TV Tower under a full moon.](assets/tashkent.svg)
 
-![GitHub dashboard for DoniyorABD. Public repositories, followers, stars, contributions, streaks, activity and programming languages. Updated daily.](assets/dashboard.svg)
+![GitHub dashboard for DoniyorABD. Public and private repository totals, commits, streaks and estimated language shares. The private snapshot date appears on the card.](assets/dashboard.svg)
 
-I build software for finance and operations teams. When two reports disagree, I want to know **which rows explain the difference**. Try a three-round version of that problem below.
+## Experience
+
+I work in finance and build software for the people who rely on the numbers.
+
+- **Inventory reconciliation.** I trace differences between warehouse counts and stock available for sale, down to the batches and reservations behind each total.
+- **ERP integration.** I built a price monitor that tracks regional changes, keeps a price history and sends Telegram alerts.
+- **Business intelligence.** I build self-hosted dashboards and check their calculations against the original reports.
+- **Developer tools.** I build browser extensions and compare how different tools count lines of code in a repository.
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Data & finance | Python · SQL · Pandas · Excel · Power BI · DAX |
+| Backend | FastAPI · SQLAlchemy · Rust · PostgreSQL · Redis |
+| Frontend | TypeScript · JavaScript · React · Next.js · Tailwind CSS |
+| Integrations | REST APIs · Telegram bots · MCP · AI agent tools |
+| Infrastructure | Linux · Docker · Coolify · Cloudflare · GitHub Actions · Jenkins |
+
+## Try my work
+
+The first challenge is a miniature version of a stock reconciliation problem. Find the missing units in three rounds.
 
 [![Play The Missing Units. Two reports disagree. Find out why in three rounds.](assets/quest.svg)](https://github.com/DoniyorABD/DoniyorABD/blob/main/quest/01.md)
 
@@ -10,20 +31,16 @@ I build software for finance and operations teams. When two reports disagree, I 
 
 [![Latest SmartUp commit](https://img.shields.io/github/last-commit/DoniyorABD/smartup-api-skill?style=flat-square&label=SmartUp%20%E2%80%A2%20last%20commit&labelColor=242424&color=d0d0d0)](https://github.com/DoniyorABD/smartup-api-skill/commits/main/)  [Quick start](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/developer-quickstart.md) · [API catalog](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/api-index.md) · [14 integration recipes](https://github.com/DoniyorABD/smartup-api-skill/blob/main/docs/en/recipes/README.md)
 
+
 <details>
-<summary><b>Behind the scenes</b> · What I build and the tools I use</summary>
+<summary><b>How I count activity</b></summary>
 
-| Project | What it does | Tools |
-| --- | --- | --- |
-| Inventory reconciliation | Explains why stock on hand differs from stock available for sale | Python, SQL, Pandas |
-| Regional price alerts | Tracks price changes and sends Telegram notifications | Python, PostgreSQL |
-| Business intelligence | Lets teams drill into reports and check totals against source data | Power BI, DAX, Python |
-| Repository analytics | Compares how different tools count lines of code | Rust, TypeScript, Next.js |
+The dashboard combines my public repositories with a dated summary of my private work. The [daily workflow](https://github.com/DoniyorABD/DoniyorABD/actions/workflows/dashboard.yml) refreshes public activity. Private totals update separately. Only aggregate counts and language sizes leave the private collection step.
 
-I deploy applications with Docker, Linux, Coolify and GitHub Actions.
+- The calendar counts commits attributed to my account on the default branches of my own non-fork repositories over 365 UTC days. The streak stays current through yesterday if today is still quiet.
+- The language chart estimates source bytes by file extension. It excludes this profile, forks and common build, dependency and generated files.
+- Pull requests, issues and reviews combine public GitHub contribution counts with activity from my private repositories. These counts use different rules from the commit calendar.
 
-**About the dashboard** · [Daily refresh](https://github.com/DoniyorABD/DoniyorABD/actions/workflows/dashboard.yml) · [Source](https://github.com/DoniyorABD/DoniyorABD/blob/main/scripts/dashboard.py)
-
-The charts use public GitHub data. Streaks cover the last 365 UTC days and stay current through yesterday if today is still quiet. Language shares measure code bytes in my public projects, excluding forks and this profile.
+[Dashboard source](https://github.com/DoniyorABD/DoniyorABD/blob/main/scripts/dashboard.py)
 
 </details>
