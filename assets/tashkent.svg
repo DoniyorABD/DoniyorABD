@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="555" viewBox="0 0 960 370" xml:space="preserve">
-<title>Doniyor Abduxakimov | Tashkent | Night | Clear</title>
+<title>Doniyor Abduxakimov | Tashkent | Night | Clouds</title>
 <style>
 text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-variant-ligatures:none}
 @keyframes blink{50%{opacity:.12}}
@@ -45,6 +45,17 @@ text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-
 <text x="937" y="178" font-size="15" fill="#f4f4f2" class="star" style="animation-delay:-6.6s">.</text>
 <text x="933" y="118" font-size="15" fill="#f4f4f2" class="star" style="animation-delay:-7.0s">:</text>
 <text x="690" y="35" font-size="11" fill="#868683" class="star" style="animation-delay:-7.8s">.</text>
+<g class="cloud">
+<text x="571" y="62" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="571" y="73" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="571" y="84" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+<text x="650" y="130" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="650" y="141" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="650" y="152" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+<text x="852" y="75" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="852" y="86" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="852" y="97" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+</g>
 <text x="570" y="150" font-size="10" fill="#575754" >                                                           / /    / </text>
 <text x="570" y="159" font-size="10" fill="#575754" >                                                         /_,\,\ /_,\</text>
 <text x="570" y="168" font-size="10" fill="#575754" > /        / /__                                  /      //:./ ,\,: ,</text>
@@ -136,7 +147,7 @@ text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-
 <text x="924" y="257" font-size="11.6" fill="#868683" >|#:. #|</text>
 <text x="28" y="34" font-size="16" fill="#f4f4f2" font-weight="bold" >[ DONIYORABD ]</text>
 <text x="193" y="34" font-size="16" fill="#bcbcb9" >/  TASHKENT  /  UTC+5</text>
-<text x="933" y="27" font-size="14" fill="#bcbcb9" font-weight="bold" text-anchor="end">NIGHT  /  CLEAR</text>
+<text x="933" y="27" font-size="14" fill="#bcbcb9" font-weight="bold" text-anchor="end">NIGHT  /  CLOUDS</text>
 <text x="25" y="66" font-size="13.4" fill="#f4f4f2" font-weight="bold" > ______    ______   __    __  ______  __    __   ______   _______  </text>
 <text x="25" y="78.3" font-size="13.4" fill="#f4f4f2" font-weight="bold" >|      \  /      \ |  \  |  \|      \|  \  /  \ /      \ |       \ </text>
 <text x="25" y="90.6" font-size="13.4" fill="#f4f4f2" font-weight="bold" >| $$$$$$\|  $$$$$$\| $$\ | $$ \$$$$$$ \$$\/  $$|  $$$$$$\| $$$$$$$\</text>
