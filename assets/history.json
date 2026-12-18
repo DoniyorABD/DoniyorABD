@@ -59,17 +59,17 @@
       "TypeScript": 6125590,
       "Vue": 162
     },
-    "2026-12-17": {
+    "2026-12-18": {
       "C": 86,
       "C#": 108,
       "C++": 20884,
       "C/C++": 6675,
-      "CSS": 800053,
+      "CSS": 813560,
       "Dart": 457738,
       "Go": 219747,
-      "HTML": 66049,
+      "HTML": 68304,
       "Java": 93,
-      "JavaScript": 1977744,
+      "JavaScript": 2039956,
       "Kotlin": 311,
       "PHP": 60,
       "PowerShell": 29233,
@@ -81,14 +81,14 @@
       "Shell": 115898,
       "Svelte": 64,
       "Swift": 2605,
-      "TypeScript": 9240876,
+      "TypeScript": 9243628,
       "Vue": 162
     }
   },
   "peaks": {
-    "Architect": 26,
+    "Architect": 27,
     "Automator": 19,
-    "Centurion": 855,
+    "Centurion": 864,
     "Marathon": 13,
     "Night Owl": 40,
     "Polyglot": 13

@@ -48,7 +48,7 @@
 <rect x="274" y="187" width="6" height="11" fill="#373735"/>
 <rect x="283" y="187" width="6" height="11" fill="#373735"/>
 <rect x="292" y="187" width="6" height="11" fill="#373735"/>
-<text x="341" y="198" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">10</text>
+<text x="341" y="198" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">11</text>
 <text x="28" y="232" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">JavaScript</text>
 <rect x="193" y="221" width="6" height="11" fill="#dededb"/>
 <rect x="202" y="221" width="6" height="11" fill="#dededb"/>
@@ -57,12 +57,12 @@
 <rect x="229" y="221" width="6" height="11" fill="#dededb"/>
 <rect x="238" y="221" width="6" height="11" fill="#dededb"/>
 <rect x="247" y="221" width="6" height="11" fill="#dededb"/>
-<rect x="256" y="221" width="6" height="11" fill="#373735"/>
+<rect x="256" y="221" width="6" height="11" fill="#dededb"/>
 <rect x="265" y="221" width="6" height="11" fill="#373735"/>
 <rect x="274" y="221" width="6" height="11" fill="#373735"/>
 <rect x="283" y="221" width="6" height="11" fill="#373735"/>
 <rect x="292" y="221" width="6" height="11" fill="#373735"/>
-<text x="341" y="232" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">9</text>
+<text x="341" y="232" fill="#f6f6f3" font-weight="bold" text-anchor="end" font-size="18">10</text>
 <text x="28" y="266" fill="#f6f6f3" font-weight="normal" text-anchor="start" font-size="18">Shell</text>
 <rect x="193" y="255" width="6" height="11" fill="#dededb"/>
 <rect x="202" y="255" width="6" height="11" fill="#dededb"/>
