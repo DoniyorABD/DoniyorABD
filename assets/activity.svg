@@ -6,13 +6,13 @@
 <text x="1052.0" y="36.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="16">DEFAULT BRANCHES  /  365 DAYS</text>
 <path d="M28 57H1052 M28 184H1052 M28 427H1052 M28 590H1052 M608 199V410 M608 445V572" stroke="#464644" fill="none" stroke-width="1"/>
 <text x="30.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">30 DAYS</text>
-<text x="30.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">208</text>
-<text x="30.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 216 prior  /  -4%</text>
+<text x="30.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">213</text>
+<text x="30.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 210 prior  /  +1%</text>
 <text x="381.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">90 DAYS</text>
-<text x="381.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">791</text>
-<text x="381.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 130 prior  /  +508%</text>
+<text x="381.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">803</text>
+<text x="381.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 130 prior  /  +518%</text>
 <text x="732.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">365 DAYS</text>
-<text x="732.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">921</text>
+<text x="732.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">933</text>
 <text x="732.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 0 prior  /  first activity</text>
 <text x="28.0" y="218.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">MONTHLY COMMITS</text>
 <text x="582.0" y="218.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="14">Latest month to date</text>
@@ -42,8 +42,8 @@
 <rect x="497.0" y="333.4" width="26.0" height="37.6" fill="#a8a8a4"/>
 <text x="510.0" y="324.4" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">136</text>
 <text x="510.0" y="397.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Nov</text>
-<rect x="543.0" y="316.5" width="26.0" height="54.5" fill="#f6f6f4"/>
-<text x="556.0" y="307.5" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">197</text>
+<rect x="543.0" y="313.2" width="26.0" height="57.8" fill="#f6f6f4"/>
+<text x="556.0" y="304.2" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">209</text>
 <text x="556.0" y="397.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Dec</text>
 <text x="633.0" y="218.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">ACTIVITY MIX</text>
 <text x="1047.0" y="218.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="14">log scale</text>
@@ -56,11 +56,11 @@
 <path d="M839 321L876.62 372.78" stroke="#464644" fill="none" stroke-width="1"/>
 <path d="M839 321L801.38 372.78" stroke="#464644" fill="none" stroke-width="1"/>
 <path d="M839 321L778.13 301.22" stroke="#464644" fill="none" stroke-width="1"/>
-<path d="M839.00 257.00L861.87 313.57L839.00 321.00L832.95 329.33L812.29 312.32Z" stroke="#eeeeed" fill="#dddddd35" stroke-width="2"/>
-<text x="839.0" y="245.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Commits 921</text>
-<text x="968.0" y="301.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">PRs 12</text>
+<path d="M839.00 257.00L865.20 312.49L839.00 321.00L829.15 334.56L812.34 312.34Z" stroke="#eeeeed" fill="#dddddd35" stroke-width="2"/>
+<text x="839.0" y="245.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Commits 933</text>
+<text x="968.0" y="301.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">PRs 18</text>
 <text x="926.0" y="405.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Issues 0</text>
-<text x="750.0" y="405.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Reviews 2</text>
+<text x="750.0" y="405.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Reviews 5</text>
 <text x="710.0" y="301.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Repos 19</text>
 <text x="28.0" y="462.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="16">AUTHOR TIME  /  TASHKENT</text>
 <text x="582.0" y="462.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="15">Peak 15:00–15:59</text>
@@ -95,7 +95,7 @@
 <rect x="515.0" y="541.0" width="16.0" height="2.0" fill="#949490"/>
 <text x="523.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">21</text>
 <rect x="538.0" y="539.9" width="16.0" height="3.1" fill="#949490"/>
-<rect x="561.0" y="539.4" width="16.0" height="3.6" fill="#949490"/>
+<rect x="561.0" y="533.3" width="16.0" height="9.7" fill="#949490"/>
 <rect x="647.0" y="499.0" width="28.0" height="44.0" fill="#949490"/>
 <text x="661.0" y="491.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">160</text>
 <text x="661.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Mon</text>
@@ -114,8 +114,8 @@
 <rect x="947.0" y="531.2" width="28.0" height="11.8" fill="#949490"/>
 <text x="961.0" y="523.2" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">43</text>
 <text x="961.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Sat</text>
-<rect x="1007.0" y="533.1" width="28.0" height="9.9" fill="#949490"/>
-<text x="1021.0" y="525.1" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">36</text>
+<rect x="1007.0" y="529.8" width="28.0" height="13.2" fill="#949490"/>
+<text x="1021.0" y="521.8" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">48</text>
 <text x="1021.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Sun</text>
 <text x="28.0" y="630.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">PUBLIC LINES</text>
 <text x="28.0" y="658.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="15">365 days</text>
