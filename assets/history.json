@@ -59,7 +59,7 @@
       "TypeScript": 6125590,
       "Vue": 162
     },
-    "2026-12-21": {
+    "2026-12-22": {
       "C": 86,
       "C#": 108,
       "C++": 20884,
@@ -73,7 +73,7 @@
       "Kotlin": 851,
       "PHP": 60,
       "PowerShell": 32039,
-      "Python": 11043533,
+      "Python": 11060361,
       "Ruby": 62,
       "Rust": 3328959,
       "SCSS": 1138,
@@ -89,9 +89,9 @@
   "peaks": {
     "Architect": 27,
     "Automator": 19,
-    "Centurion": 933,
+    "Centurion": 935,
     "Marathon": 13,
-    "Night Owl": 64,
+    "Night Owl": 65,
     "Polyglot": 13
   }
 }
