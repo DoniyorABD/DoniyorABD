@@ -59,7 +59,7 @@
       "TypeScript": 6125590,
       "Vue": 162
     },
-    "2026-12-22": {
+    "2026-12-23": {
       "C": 86,
       "C#": 108,
       "C++": 20884,
@@ -69,19 +69,19 @@
       "Go": 219747,
       "HTML": 69405,
       "Java": 93,
-      "JavaScript": 2196333,
+      "JavaScript": 2232078,
       "Kotlin": 851,
       "PHP": 60,
-      "PowerShell": 32039,
+      "PowerShell": 32986,
       "Python": 11060361,
       "Ruby": 62,
-      "Rust": 3328959,
+      "Rust": 3874529,
       "SCSS": 1138,
-      "SQL": 983353,
-      "Shell": 122442,
+      "SQL": 1026084,
+      "Shell": 122872,
       "Svelte": 64,
       "Swift": 2605,
-      "TypeScript": 10927078,
+      "TypeScript": 11047166,
       "Vue": 162,
       "Zig": 22
     }
@@ -89,7 +89,7 @@
   "peaks": {
     "Architect": 27,
     "Automator": 19,
-    "Centurion": 935,
+    "Centurion": 936,
     "Marathon": 13,
     "Night Owl": 65,
     "Polyglot": 13
