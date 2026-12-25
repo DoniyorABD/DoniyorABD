@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="555" viewBox="0 0 960 370" xml:space="preserve">
-<title>Doniyor Abduxakimov | Tashkent | Night | Clear</title>
+<title>Doniyor Abduxakimov | Tashkent | Day | Clouds</title>
 <style>
 text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-variant-ligatures:none}
 @keyframes blink{50%{opacity:.12}}
@@ -19,50 +19,68 @@ text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <rect width="960" height="370" fill="#111110"/>
-<text x="590" y="45" font-size="9.6" fill="#868683" font-weight="bold" >           *+=***=+*           </text>
-<text x="590" y="54" font-size="9.6" fill="#868683" font-weight="bold" >       =+8@@888%88#8%8=*       </text>
-<text x="590" y="63" font-size="9.6" fill="#868683" font-weight="bold" >     =%%8#%@#8##%@8#%@8#%+     </text>
-<text x="590" y="72" font-size="9.6" fill="#868683" font-weight="bold" >   **##@@@8%##88%%%%@%%%88*+   </text>
-<text x="590" y="81" font-size="9.6" fill="#868683" font-weight="bold" >  =#8%@#+%%%####@@88#@@@8@%8*  </text>
-<text x="590" y="90" font-size="9.6" fill="#868683" font-weight="bold" > +#8#@##%*#*###+#@%#%#@@#%%%8= </text>
-<text x="590" y="99" font-size="9.6" fill="#868683" font-weight="bold" > +@@@*%*+%%+*+%%++888@8%%%%@8= </text>
-<text x="590" y="108" font-size="9.6" fill="#868683" font-weight="bold" >+%%8%#####*%++*##*8%@#8##@%%8#*</text>
-<text x="590" y="117" font-size="9.6" fill="#868683" font-weight="bold" >=@#8#%%%%#%%#**%%8%88%8%@%8@%8+</text>
-<text x="590" y="126" font-size="9.6" fill="#868683" font-weight="bold" >=@%%%@@%+*%+%*%+@8@%#%%8@@%@@#+</text>
-<text x="590" y="135" font-size="9.6" fill="#868683" font-weight="bold" > +##%#%@%%8@%8#@#8@8@8%8@8@#8* </text>
-<text x="590" y="144" font-size="9.6" fill="#868683" font-weight="bold" > *@%8%##@@88%#%@##%#8@8%8@@#%* </text>
-<text x="590" y="153" font-size="9.6" fill="#868683" font-weight="bold" >  *8888@8@%%#8##%%@8%#@88%8@+  </text>
-<text x="590" y="162" font-size="9.6" fill="#868683" font-weight="bold" >   =+%#88@@@%@888####@#%8%+=   </text>
-<text x="590" y="171" font-size="9.6" fill="#868683" font-weight="bold" >     *#@8%8@##%8@%##@@@8%*     </text>
-<text x="590" y="180" font-size="9.6" fill="#868683" font-weight="bold" >       *=@%%8%@%8@8##@==       </text>
-<text x="590" y="189" font-size="9.6" fill="#868683" font-weight="bold" >           **==*+=*=           </text>
-<text x="708" y="35" font-size="11" fill="#f4f4f2" class="star" style="animation-delay:-0.0s">.</text>
-<text x="879" y="142" font-size="11" fill="#f4f4f2" class="star" style="animation-delay:-0.8s">*</text>
-<text x="901" y="100" font-size="15" fill="#bcbcb9" class="star" style="animation-delay:-2.2s">*</text>
-<text x="908" y="87" font-size="15" fill="#f4f4f2" class="star" style="animation-delay:-2.4s">*</text>
-<text x="934" y="71" font-size="11" fill="#f4f4f2" class="star" style="animation-delay:-2.8s">:</text>
-<text x="753" y="37" font-size="11" fill="#bcbcb9" class="star" style="animation-delay:-6.4s">:</text>
-<text x="937" y="178" font-size="15" fill="#f4f4f2" class="star" style="animation-delay:-6.6s">.</text>
-<text x="933" y="118" font-size="15" fill="#f4f4f2" class="star" style="animation-delay:-7.0s">:</text>
-<text x="690" y="35" font-size="11" fill="#868683" class="star" style="animation-delay:-7.8s">.</text>
-<text x="570" y="150" font-size="10" fill="#575754" >                                                           / /    / </text>
-<text x="570" y="159" font-size="10" fill="#575754" >                                                         /_,\,\ /_,\</text>
-<text x="570" y="168" font-size="10" fill="#575754" > /        / /__                                  /      //:./ ,\,: ,</text>
-<text x="570" y="177" font-size="10" fill="#575754" >//\_ /  /_:\:,:\                                //\  / /:.: :  , . .</text>
-<text x="570" y="186" font-size="10" fill="#575754" >, ,,\:\_/: : ::,\__    /           /            /:/\_,\/ .  : .. ..:</text>
-<text x="570" y="195" font-size="10" fill="#575754" >  ::/ :/  . :...,,/\_ //\____     /:            :: // :   ::. . : : </text>
-<text x="570" y="204" font-size="10" fill="#575754" >.:: :  :::      .: /,\/ ,:,,/\__ /:              :: :.:  .:.  .  .. </text>
-<text x="570" y="213" font-size="10" fill="#575754" >  : . .  :. : .. .  :,. ::.. ,,:\:.                 .:  .  : :.  :  </text>
-<text x="570" y="222" font-size="10" fill="#575754" > .   :::  .    . .: .:  :::.  :.:::.            :......   . ..:  .: </text>
-<text x="570" y="176" font-size="10" fill="#868683" >     /          /          /  /                                     </text>
-<text x="570" y="185" font-size="10" fill="#868683" >    /:\ /     /_:\    / /__/\_,\                                    </text>
-<text x="570" y="194" font-size="10" fill="#868683" >   /, /\:\   /// :\  /,\,/, :,::\__                                 </text>
-<text x="570" y="203" font-size="10" fill="#868683" >  //::.,.:\ /, :  ,\_,.,  . .: ./:,\                    /           </text>
-<text x="570" y="212" font-size="10" fill="#868683" >__,:.:. :::\,::: ::/: ::: . .    :.,             /   /__/\ /   /_   </text>
-<text x="570" y="221" font-size="10" fill="#868683" >//    ::.: :. :.: :..  .: :..:.  :.             \,\ //,,.,\/\ //,\  </text>
-<text x="570" y="230" font-size="10" fill="#868683" >  .:   .  .:  ::    :  .  ..     :::            ,./\/.   :::,\/ :/\ </text>
-<text x="570" y="239" font-size="10" fill="#868683" > :. .: . .::  .::   : :..::  ....  :             :::   : .   , . ::\</text>
-<text x="570" y="248" font-size="10" fill="#868683" >  . .   . :   .  ..: :: .: ::..  .:.             .   .:   . :  .   ,</text>
+<rect y="0" width="960" height="17" fill="rgb(29,31,33)"/>
+<rect y="17" width="960" height="17" fill="rgb(28,30,32)"/>
+<rect y="34" width="960" height="17" fill="rgb(27,29,31)"/>
+<rect y="51" width="960" height="17" fill="rgb(26,28,30)"/>
+<rect y="68" width="960" height="17" fill="rgb(25,27,29)"/>
+<rect y="85" width="960" height="17" fill="rgb(24,26,28)"/>
+<rect y="102" width="960" height="17" fill="rgb(23,25,27)"/>
+<rect y="119" width="960" height="17" fill="rgb(22,24,26)"/>
+<rect y="136" width="960" height="17" fill="rgb(21,23,25)"/>
+<rect y="153" width="960" height="17" fill="rgb(20,22,24)"/>
+<rect y="170" width="960" height="17" fill="rgb(19,21,23)"/>
+<rect y="187" width="960" height="17" fill="rgb(18,20,22)"/>
+<rect y="204" width="960" height="17" fill="rgb(17,19,21)"/>
+<rect y="221" width="960" height="17" fill="rgb(16,18,20)"/>
+<rect y="238" width="960" height="17" fill="rgb(15,17,19)"/>
+<rect y="255" width="960" height="17" fill="rgb(14,16,18)"/>
+<text x="647.5" y="38" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++</text>
+<text x="624.7" y="47" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++++++++++</text>
+<text x="613.3" y="56" font-size="9.5" fill="#575754" font-weight="bold" >######################</text>
+<text x="607.6" y="65" font-size="9.5" fill="#575754" font-weight="bold" >########################</text>
+<text x="601.9" y="74" font-size="9.5" fill="#575754" font-weight="bold" >##########################</text>
+<text x="596.2" y="83" font-size="9.5" fill="#575754" font-weight="bold" >############################</text>
+<text x="590.5" y="92" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="101" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="110" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="119" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="128" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="596.2" y="137" font-size="9.5" fill="#575754" font-weight="bold" >############################</text>
+<text x="601.9" y="146" font-size="9.5" fill="#575754" font-weight="bold" >##########################</text>
+<text x="607.6" y="155" font-size="9.5" fill="#575754" font-weight="bold" >########################</text>
+<text x="613.3" y="164" font-size="9.5" fill="#575754" font-weight="bold" >######################</text>
+<text x="624.7" y="173" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++++++++++</text>
+<text x="647.5" y="182" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++</text>
+<g class="cloud">
+<text x="571" y="62" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="571" y="73" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="571" y="84" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+<text x="650" y="130" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="650" y="141" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="650" y="152" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+<text x="852" y="75" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="852" y="86" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="852" y="97" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+</g>
+<text x="570" y="150" font-size="10" fill="#575754" >                  / /                                               </text>
+<text x="570" y="159" font-size="10" fill="#575754" >                 //\,\  / /                      /                  </text>
+<text x="570" y="168" font-size="10" fill="#575754" > /  /          /_/.:./\_/\/\                    //\ /_ /_           </text>
+<text x="570" y="177" font-size="10" fill="#575754" >//\_/\  /  /  /// ... :, /.:\                   / ,\,,\:/\_      /  </text>
+<text x="570" y="186" font-size="10" fill="#575754" >, ,, ,\_,\_:\_,..: : . :: .::\                   . /..:..//\ / /_,\_</text>
+<text x="570" y="195" font-size="10" fill="#575754" >:  :  ,/ /,.,, ..  .:. :::. .,\  /              ..  :  :. ::\:\::.:/</text>
+<text x="570" y="204" font-size="10" fill="#575754" >:.: ::::.  : : .. ..:.: ::.. ./\_,\             :: : ..  :  / : :   </text>
+<text x="570" y="213" font-size="10" fill="#575754" >.. :... .::::..    ::   :  . : /, :\             . .   : . .    .   </text>
+<text x="570" y="222" font-size="10" fill="#575754" >   :   .. :: .. . .   : .:   :..   ,            :.::.:  : ..: .  ::.</text>
+<text x="570" y="176" font-size="10" fill="#868683" >                /  /                                      / /       </text>
+<text x="570" y="185" font-size="10" fill="#868683" >               /,\_,\            /                       /:\,\      </text>
+<text x="570" y="194" font-size="10" fill="#868683" >       / /_ / /, /, /\       /  //\_                  / /: : ,\     </text>
+<text x="570" y="203" font-size="10" fill="#868683" >/     /:\::\:\/:.  .::\_    /,\_/ /:            / /  /,\,  :. /\    </text>
+<text x="570" y="212" font-size="10" fill="#868683" >:\_  /,./:.,.:: ...   ,,\_ /: /,:::             ,\:\_: ,: .   ::\   </text>
+<text x="570" y="221" font-size="10" fill="#868683" >:,/\_,. . ..       :.  :::\,:  :  :.            :: ,:...::  :  :/\ /</text>
+<text x="570" y="230" font-size="10" fill="#868683" >. .:/.:::.:  ..   .   :.  /.  : :  .            ::  ..  .  . : : :\:</text>
+<text x="570" y="239" font-size="10" fill="#868683" >    .  .:  .   :    .::..    :::  :             :   ::  . : ::: : :.</text>
+<text x="570" y="248" font-size="10" fill="#868683" >  :.   :  :    ...  : .  .   .  :..:               :..  .  .:::.   .</text>
 <rect x="811" y="85" width="23" height="147" fill="#111110"/>
 <text x="725" y="53" font-size="13" fill="#f4f4f2" font-weight="bold" >            |            </text>
 <text x="725" y="63" font-size="13" fill="#f4f4f2" font-weight="bold" >            !            </text>
@@ -87,56 +105,61 @@ text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-
 <text x="818" y="43" font-size="14" fill="#f4f4f2" font-weight="bold" class="blink">*</text>
 <rect x="525" y="233" width="49" height="30" fill="#111110"/>
 <text x="525" y="237" font-size="11.6" fill="#bcbcb9" >_______</text>
-<text x="525" y="247" font-size="11.6" fill="#bcbcb9" >|# #::|</text>
-<text x="525" y="257" font-size="11.6" fill="#868683" >|:# #:|</text>
-<rect x="574" y="223" width="42" height="40" fill="#111110"/>
-<text x="574" y="227" font-size="11.6" fill="#bcbcb9" >______</text>
-<text x="574" y="237" font-size="11.6" fill="#bcbcb9" >|.##.|</text>
-<text x="574" y="247" font-size="11.6" fill="#868683" >|:.# |</text>
-<text x="574" y="257" font-size="11.6" fill="#bcbcb9" >|#.: |</text>
-<rect x="616" y="203" width="42" height="60" fill="#111110"/>
-<text x="616" y="207" font-size="11.6" fill="#bcbcb9" >______</text>
-<text x="616" y="217" font-size="11.6" fill="#bcbcb9" >| .##|</text>
-<text x="616" y="227" font-size="11.6" fill="#868683" >|.# :|</text>
-<text x="616" y="237" font-size="11.6" fill="#bcbcb9" >| . #|</text>
-<text x="616" y="247" font-size="11.6" fill="#868683" >|#.  |</text>
-<text x="616" y="257" font-size="11.6" fill="#bcbcb9" >|. :.|</text>
-<rect x="658" y="223" width="42" height="40" fill="#111110"/>
-<text x="658" y="227" font-size="11.6" fill="#bcbcb9" >______</text>
-<text x="658" y="237" font-size="11.6" fill="#bcbcb9" >|::.:|</text>
-<text x="658" y="247" font-size="11.6" fill="#868683" >| .#:|</text>
-<text x="658" y="257" font-size="11.6" fill="#bcbcb9" >|. ::|</text>
-<rect x="700" y="193" width="35" height="70" fill="#111110"/>
-<text x="700" y="197" font-size="11.6" fill="#bcbcb9" >_____</text>
-<text x="700" y="207" font-size="11.6" fill="#bcbcb9" >|:#:|</text>
-<text x="700" y="217" font-size="11.6" fill="#868683" >|:.:|</text>
-<text x="700" y="227" font-size="11.6" fill="#bcbcb9" >| .:|</text>
-<text x="700" y="237" font-size="11.6" fill="#868683" >| #:|</text>
-<text x="700" y="247" font-size="11.6" fill="#bcbcb9" >|:::|</text>
-<text x="700" y="257" font-size="11.6" fill="#868683" >|#:.|</text>
-<rect x="735" y="243" width="49" height="20" fill="#111110"/>
-<text x="735" y="247" font-size="11.6" fill="#bcbcb9" >_______</text>
-<text x="735" y="257" font-size="11.6" fill="#bcbcb9" >|.. # |</text>
-<rect x="784" y="243" width="42" height="20" fill="#111110"/>
-<text x="784" y="247" font-size="11.6" fill="#bcbcb9" >______</text>
-<text x="784" y="257" font-size="11.6" fill="#bcbcb9" >|...#|</text>
-<rect x="826" y="243" width="49" height="20" fill="#111110"/>
-<text x="826" y="247" font-size="11.6" fill="#bcbcb9" >_______</text>
-<text x="826" y="257" font-size="11.6" fill="#bcbcb9" >| ..##|</text>
-<rect x="875" y="243" width="49" height="20" fill="#111110"/>
-<text x="875" y="247" font-size="11.6" fill="#bcbcb9" >_______</text>
-<text x="875" y="257" font-size="11.6" fill="#bcbcb9" >| ...:|</text>
-<rect x="924" y="193" width="49" height="70" fill="#111110"/>
-<text x="924" y="197" font-size="11.6" fill="#bcbcb9" >_______</text>
-<text x="924" y="207" font-size="11.6" fill="#bcbcb9" >|   ..|</text>
-<text x="924" y="217" font-size="11.6" fill="#868683" >|:: # |</text>
-<text x="924" y="227" font-size="11.6" fill="#bcbcb9" >|..## |</text>
-<text x="924" y="237" font-size="11.6" fill="#868683" >| ::# |</text>
-<text x="924" y="247" font-size="11.6" fill="#bcbcb9" >| ###:|</text>
-<text x="924" y="257" font-size="11.6" fill="#868683" >|#:. #|</text>
+<text x="525" y="247" font-size="11.6" fill="#bcbcb9" >| :.::|</text>
+<text x="525" y="257" font-size="11.6" fill="#868683" >|. :. |</text>
+<rect x="574" y="213" width="49" height="50" fill="#111110"/>
+<text x="574" y="217" font-size="11.6" fill="#bcbcb9" >_______</text>
+<text x="574" y="227" font-size="11.6" fill="#bcbcb9" >|#:: #|</text>
+<text x="574" y="237" font-size="11.6" fill="#868683" >| : .:|</text>
+<text x="574" y="247" font-size="11.6" fill="#bcbcb9" >|:#:  |</text>
+<text x="574" y="257" font-size="11.6" fill="#868683" >| :. .|</text>
+<rect x="623" y="203" width="35" height="60" fill="#111110"/>
+<text x="623" y="207" font-size="11.6" fill="#bcbcb9" >_____</text>
+<text x="623" y="217" font-size="11.6" fill="#bcbcb9" >|::#|</text>
+<text x="623" y="227" font-size="11.6" fill="#868683" >|: #|</text>
+<text x="623" y="237" font-size="11.6" fill="#bcbcb9" >|.:.|</text>
+<text x="623" y="247" font-size="11.6" fill="#868683" >|#..|</text>
+<text x="623" y="257" font-size="11.6" fill="#bcbcb9" >|:  |</text>
+<rect x="658" y="233" width="28" height="30" fill="#111110"/>
+<text x="658" y="237" font-size="11.6" fill="#bcbcb9" >____</text>
+<text x="658" y="247" font-size="11.6" fill="#bcbcb9" >|  |</text>
+<text x="658" y="257" font-size="11.6" fill="#868683" >|  |</text>
+<rect x="686" y="213" width="42" height="50" fill="#111110"/>
+<text x="686" y="217" font-size="11.6" fill="#bcbcb9" >______</text>
+<text x="686" y="227" font-size="11.6" fill="#bcbcb9" >|.:# |</text>
+<text x="686" y="237" font-size="11.6" fill="#868683" >|::::|</text>
+<text x="686" y="247" font-size="11.6" fill="#bcbcb9" >|.# :|</text>
+<text x="686" y="257" font-size="11.6" fill="#868683" >| # #|</text>
+<rect x="728" y="213" width="28" height="50" fill="#111110"/>
+<text x="728" y="217" font-size="11.6" fill="#bcbcb9" >____</text>
+<text x="728" y="227" font-size="11.6" fill="#bcbcb9" >|  |</text>
+<text x="728" y="237" font-size="11.6" fill="#868683" >|.#|</text>
+<text x="728" y="247" font-size="11.6" fill="#bcbcb9" >| #|</text>
+<text x="728" y="257" font-size="11.6" fill="#868683" >| .|</text>
+<rect x="756" y="243" width="28" height="20" fill="#111110"/>
+<text x="756" y="247" font-size="11.6" fill="#bcbcb9" >____</text>
+<text x="756" y="257" font-size="11.6" fill="#bcbcb9" >|:#|</text>
+<rect x="784" y="243" width="28" height="20" fill="#111110"/>
+<text x="784" y="247" font-size="11.6" fill="#bcbcb9" >____</text>
+<text x="784" y="257" font-size="11.6" fill="#bcbcb9" >|::|</text>
+<rect x="812" y="243" width="42" height="20" fill="#111110"/>
+<text x="812" y="247" font-size="11.6" fill="#bcbcb9" >______</text>
+<text x="812" y="257" font-size="11.6" fill="#bcbcb9" >|##:.|</text>
+<rect x="854" y="243" width="28" height="20" fill="#111110"/>
+<text x="854" y="247" font-size="11.6" fill="#bcbcb9" >____</text>
+<text x="854" y="257" font-size="11.6" fill="#bcbcb9" >|.#|</text>
+<rect x="882" y="243" width="28" height="20" fill="#111110"/>
+<text x="882" y="247" font-size="11.6" fill="#bcbcb9" >____</text>
+<text x="882" y="257" font-size="11.6" fill="#bcbcb9" >|.#|</text>
+<rect x="910" y="213" width="49" height="50" fill="#111110"/>
+<text x="910" y="217" font-size="11.6" fill="#bcbcb9" >_______</text>
+<text x="910" y="227" font-size="11.6" fill="#bcbcb9" >|#   #|</text>
+<text x="910" y="237" font-size="11.6" fill="#868683" >|  . .|</text>
+<text x="910" y="247" font-size="11.6" fill="#bcbcb9" >|  :::|</text>
+<text x="910" y="257" font-size="11.6" fill="#868683" >|:. .#|</text>
 <text x="28" y="34" font-size="16" fill="#f4f4f2" font-weight="bold" >[ DONIYORABD ]</text>
 <text x="193" y="34" font-size="16" fill="#bcbcb9" >/  TASHKENT  /  UTC+5</text>
-<text x="933" y="27" font-size="14" fill="#bcbcb9" font-weight="bold" text-anchor="end">NIGHT  /  CLEAR</text>
+<text x="933" y="27" font-size="14" fill="#bcbcb9" font-weight="bold" text-anchor="end">SUN UP  /  CLOUDS</text>
 <text x="25" y="66" font-size="13.4" fill="#f4f4f2" font-weight="bold" > ______    ______   __    __  ______  __    __   ______   _______  </text>
 <text x="25" y="78.3" font-size="13.4" fill="#f4f4f2" font-weight="bold" >|      \  /      \ |  \  |  \|      \|  \  /  \ /      \ |       \ </text>
 <text x="25" y="90.6" font-size="13.4" fill="#f4f4f2" font-weight="bold" >| $$$$$$\|  $$$$$$\| $$\ | $$ \$$$$$$ \$$\/  $$|  $$$$$$\| $$$$$$$\</text>
