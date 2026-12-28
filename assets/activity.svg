@@ -6,13 +6,13 @@
 <text x="1052.0" y="36.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="16">DEFAULT BRANCHES  /  365 DAYS</text>
 <path d="M28 57H1052 M28 184H1052 M28 427H1052 M28 590H1052 M608 199V410 M608 445V572" stroke="#464644" fill="none" stroke-width="1"/>
 <text x="30.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">30 DAYS</text>
-<text x="30.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">144</text>
-<text x="30.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 76 prior  /  +89%</text>
+<text x="30.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">148</text>
+<text x="30.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 76 prior  /  +95%</text>
 <text x="381.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">90 DAYS</text>
-<text x="381.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">581</text>
-<text x="381.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 163 prior  /  +256%</text>
+<text x="381.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">585</text>
+<text x="381.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 163 prior  /  +259%</text>
 <text x="732.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">365 DAYS</text>
-<text x="732.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">744</text>
+<text x="732.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">748</text>
 <text x="732.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 0 prior  /  first activity</text>
 <text x="28.0" y="218.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">MONTHLY COMMITS</text>
 <text x="582.0" y="218.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="14">Latest month to date</text>
@@ -42,8 +42,8 @@
 <rect x="497.0" y="354.0" width="26.0" height="17.0" fill="#a8a8a4"/>
 <text x="510.0" y="345.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">55</text>
 <text x="510.0" y="397.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Nov</text>
-<rect x="543.0" y="326.6" width="26.0" height="44.4" fill="#f6f6f4"/>
-<text x="556.0" y="317.6" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">144</text>
+<rect x="543.0" y="325.4" width="26.0" height="45.6" fill="#f6f6f4"/>
+<text x="556.0" y="316.4" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">148</text>
 <text x="556.0" y="397.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Dec</text>
 <text x="633.0" y="218.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">ACTIVITY MIX</text>
 <text x="1047.0" y="218.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="14">log scale</text>
@@ -56,8 +56,8 @@
 <path d="M839 321L876.62 372.78" stroke="#464644" fill="none" stroke-width="1"/>
 <path d="M839 321L801.38 372.78" stroke="#464644" fill="none" stroke-width="1"/>
 <path d="M839 321L778.13 301.22" stroke="#464644" fill="none" stroke-width="1"/>
-<path d="M839.00 257.00L867.45 311.76L839.00 321.00L822.56 343.63L814.71 313.11Z" stroke="#eeeeed" fill="#dddddd35" stroke-width="2"/>
-<text x="839.0" y="245.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Commits 744</text>
+<path d="M839.00 257.00L867.43 311.76L839.00 321.00L822.57 343.61L814.73 313.11Z" stroke="#eeeeed" fill="#dddddd35" stroke-width="2"/>
+<text x="839.0" y="245.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Commits 748</text>
 <text x="968.0" y="301.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">PRs 21</text>
 <text x="926.0" y="405.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Issues 0</text>
 <text x="750.0" y="405.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Reviews 17</text>
@@ -72,9 +72,9 @@
 <text x="109.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">03</text>
 <rect x="124.0" y="540.0" width="16.0" height="3.0" fill="#949490"/>
 <rect x="147.0" y="534.5" width="16.0" height="8.5" fill="#949490"/>
-<rect x="170.0" y="538.7" width="16.0" height="4.3" fill="#949490"/>
+<rect x="170.0" y="537.5" width="16.0" height="5.5" fill="#949490"/>
 <text x="178.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">06</text>
-<rect x="193.0" y="540.6" width="16.0" height="2.4" fill="#949490"/>
+<rect x="193.0" y="539.3" width="16.0" height="3.7" fill="#949490"/>
 <rect x="216.0" y="538.1" width="16.0" height="4.9" fill="#949490"/>
 <rect x="239.0" y="509.5" width="16.0" height="33.5" fill="#949490"/>
 <text x="247.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">09</text>
@@ -96,8 +96,8 @@
 <text x="523.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">21</text>
 <rect x="538.0" y="540.6" width="16.0" height="2.4" fill="#949490"/>
 <rect x="561.0" y="530.8" width="16.0" height="12.2" fill="#949490"/>
-<rect x="647.0" y="488.7" width="28.0" height="54.3" fill="#949490"/>
-<text x="661.0" y="480.7" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">148</text>
+<rect x="647.0" y="487.2" width="28.0" height="55.8" fill="#949490"/>
+<text x="661.0" y="479.2" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">152</text>
 <text x="661.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Mon</text>
 <rect x="707.0" y="510.3" width="28.0" height="32.7" fill="#949490"/>
 <text x="721.0" y="502.3" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">89</text>
@@ -120,9 +120,9 @@
 <text x="28.0" y="630.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">PUBLIC LINES</text>
 <text x="28.0" y="658.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="15">365 days</text>
 <text x="289.0" y="625.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="15">ADDED</text>
-<text x="289.0" y="660.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="25">306,083</text>
+<text x="289.0" y="660.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="25">309,254</text>
 <text x="555.0" y="625.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="15">REMOVED</text>
-<text x="555.0" y="660.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="25">32,977</text>
+<text x="555.0" y="660.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="25">33,088</text>
 <text x="821.0" y="625.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="15">NET</text>
-<text x="821.0" y="660.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="25">+273,106</text>
+<text x="821.0" y="660.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="25">+276,166</text>
 </svg>
