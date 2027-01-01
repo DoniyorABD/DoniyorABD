@@ -10,72 +10,72 @@
 <text x="729.0" y="86.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Rust</text>
 <text x="860.0" y="86.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">JavaScript</text>
 <text x="991.0" y="86.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Other</text>
-<text x="28.0" y="115.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Jun 2026</text>
-<rect x="137.0" y="103.0" width="31.5" height="13.0" fill="#f8f8f3"/>
-<text x="467.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">12.8%</text>
-<rect x="168.5" y="103.0" width="171.1" height="13.0" fill="#b4b4b1"/>
-<text x="598.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">69.8%</text>
-<rect x="339.5" y="103.0" width="0.0" height="13.0" fill="#898989"/>
+<text x="28.0" y="115.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Aug 2026</text>
+<rect x="137.0" y="103.0" width="16.3" height="13.0" fill="#f8f8f3"/>
+<text x="467.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">6.6%</text>
+<rect x="153.3" y="103.0" width="216.8" height="13.0" fill="#b4b4b1"/>
+<text x="598.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">88.5%</text>
+<rect x="370.0" y="103.0" width="0.0" height="13.0" fill="#898989"/>
 <text x="729.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.0%</text>
-<rect x="339.5" y="103.0" width="2.0" height="13.0" fill="#626262"/>
-<text x="860.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.8%</text>
-<rect x="341.5" y="103.0" width="40.5" height="13.0" fill="#404040"/>
-<text x="991.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">16.5%</text>
-<text x="28.0" y="148.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Aug 2026</text>
-<rect x="137.0" y="136.0" width="16.3" height="13.0" fill="#f8f8f3"/>
-<text x="467.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">6.6%</text>
-<rect x="153.3" y="136.0" width="216.8" height="13.0" fill="#b4b4b1"/>
-<text x="598.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">88.5%</text>
-<rect x="370.0" y="136.0" width="0.0" height="13.0" fill="#898989"/>
+<rect x="370.0" y="103.0" width="0.5" height="13.0" fill="#626262"/>
+<text x="860.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.2%</text>
+<rect x="370.5" y="103.0" width="11.5" height="13.0" fill="#404040"/>
+<text x="991.0" y="115.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">4.7%</text>
+<text x="28.0" y="148.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Sep 2026</text>
+<rect x="137.0" y="136.0" width="128.2" height="13.0" fill="#f8f8f3"/>
+<text x="467.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">52.3%</text>
+<rect x="265.2" y="136.0" width="108.4" height="13.0" fill="#b4b4b1"/>
+<text x="598.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">44.2%</text>
+<rect x="373.6" y="136.0" width="0.0" height="13.0" fill="#898989"/>
 <text x="729.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.0%</text>
-<rect x="370.0" y="136.0" width="0.5" height="13.0" fill="#626262"/>
-<text x="860.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.2%</text>
-<rect x="370.5" y="136.0" width="11.5" height="13.0" fill="#404040"/>
-<text x="991.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">4.7%</text>
-<text x="28.0" y="181.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Sep 2026</text>
-<rect x="137.0" y="169.0" width="128.2" height="13.0" fill="#f8f8f3"/>
-<text x="467.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">52.3%</text>
-<rect x="265.2" y="169.0" width="108.4" height="13.0" fill="#b4b4b1"/>
-<text x="598.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">44.2%</text>
-<rect x="373.6" y="169.0" width="0.0" height="13.0" fill="#898989"/>
+<rect x="373.6" y="136.0" width="0.3" height="13.0" fill="#626262"/>
+<text x="860.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.1%</text>
+<rect x="373.8" y="136.0" width="8.2" height="13.0" fill="#404040"/>
+<text x="991.0" y="148.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">3.3%</text>
+<text x="28.0" y="181.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Oct 2026</text>
+<rect x="137.0" y="169.0" width="111.4" height="13.0" fill="#f8f8f3"/>
+<text x="467.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">45.5%</text>
+<rect x="248.4" y="169.0" width="71.1" height="13.0" fill="#b4b4b1"/>
+<text x="598.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">29.0%</text>
+<rect x="319.5" y="169.0" width="0.0" height="13.0" fill="#898989"/>
 <text x="729.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.0%</text>
-<rect x="373.6" y="169.0" width="0.3" height="13.0" fill="#626262"/>
-<text x="860.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.1%</text>
-<rect x="373.8" y="169.0" width="8.2" height="13.0" fill="#404040"/>
-<text x="991.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">3.3%</text>
-<text x="28.0" y="214.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Oct 2026</text>
-<rect x="137.0" y="202.0" width="111.4" height="13.0" fill="#f8f8f3"/>
-<text x="467.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">45.5%</text>
-<rect x="248.4" y="202.0" width="71.1" height="13.0" fill="#b4b4b1"/>
-<text x="598.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">29.0%</text>
-<rect x="319.5" y="202.0" width="0.0" height="13.0" fill="#898989"/>
-<text x="729.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">0.0%</text>
-<rect x="319.5" y="202.0" width="36.3" height="13.0" fill="#626262"/>
-<text x="860.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">14.8%</text>
-<rect x="355.7" y="202.0" width="26.3" height="13.0" fill="#404040"/>
-<text x="991.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">10.7%</text>
-<text x="28.0" y="247.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Nov 2026</text>
-<rect x="137.0" y="235.0" width="106.6" height="13.0" fill="#f8f8f3"/>
-<text x="467.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">43.5%</text>
-<rect x="243.6" y="235.0" width="81.2" height="13.0" fill="#b4b4b1"/>
-<text x="598.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">33.2%</text>
-<rect x="324.8" y="235.0" width="10.9" height="13.0" fill="#898989"/>
-<text x="729.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">4.5%</text>
-<rect x="335.8" y="235.0" width="24.1" height="13.0" fill="#626262"/>
-<text x="860.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.8%</text>
-<rect x="359.9" y="235.0" width="22.1" height="13.0" fill="#404040"/>
-<text x="991.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.0%</text>
-<text x="28.0" y="280.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Dec 2026</text>
-<rect x="137.0" y="268.0" width="101.2" height="13.0" fill="#f8f8f3"/>
-<text x="467.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">41.3%</text>
-<rect x="238.2" y="268.0" width="70.9" height="13.0" fill="#b4b4b1"/>
-<text x="598.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">28.9%</text>
-<rect x="309.1" y="268.0" width="31.9" height="13.0" fill="#898989"/>
-<text x="729.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">13.0%</text>
-<rect x="341.0" y="268.0" width="18.7" height="13.0" fill="#626262"/>
-<text x="860.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">7.6%</text>
-<rect x="359.7" y="268.0" width="22.3" height="13.0" fill="#404040"/>
-<text x="991.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.1%</text>
+<rect x="319.5" y="169.0" width="36.3" height="13.0" fill="#626262"/>
+<text x="860.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">14.8%</text>
+<rect x="355.7" y="169.0" width="26.3" height="13.0" fill="#404040"/>
+<text x="991.0" y="181.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">10.7%</text>
+<text x="28.0" y="214.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Nov 2026</text>
+<rect x="137.0" y="202.0" width="106.6" height="13.0" fill="#f8f8f3"/>
+<text x="467.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">43.5%</text>
+<rect x="243.6" y="202.0" width="81.2" height="13.0" fill="#b4b4b1"/>
+<text x="598.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">33.2%</text>
+<rect x="324.8" y="202.0" width="10.9" height="13.0" fill="#898989"/>
+<text x="729.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">4.5%</text>
+<rect x="335.8" y="202.0" width="24.1" height="13.0" fill="#626262"/>
+<text x="860.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.8%</text>
+<rect x="359.9" y="202.0" width="22.1" height="13.0" fill="#404040"/>
+<text x="991.0" y="214.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.0%</text>
+<text x="28.0" y="247.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Dec 2026</text>
+<rect x="137.0" y="235.0" width="101.2" height="13.0" fill="#f8f8f3"/>
+<text x="467.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">41.3%</text>
+<rect x="238.2" y="235.0" width="70.9" height="13.0" fill="#b4b4b1"/>
+<text x="598.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">28.9%</text>
+<rect x="309.1" y="235.0" width="31.9" height="13.0" fill="#898989"/>
+<text x="729.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">13.0%</text>
+<rect x="341.0" y="235.0" width="18.7" height="13.0" fill="#626262"/>
+<text x="860.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">7.6%</text>
+<rect x="359.7" y="235.0" width="22.3" height="13.0" fill="#404040"/>
+<text x="991.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.1%</text>
+<text x="28.0" y="280.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Jan 2027</text>
+<rect x="137.0" y="268.0" width="103.8" height="13.0" fill="#f8f8f3"/>
+<text x="467.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">42.4%</text>
+<rect x="240.8" y="268.0" width="69.8" height="13.0" fill="#b4b4b1"/>
+<text x="598.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">28.5%</text>
+<rect x="310.6" y="268.0" width="31.2" height="13.0" fill="#898989"/>
+<text x="729.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">12.7%</text>
+<rect x="341.8" y="268.0" width="18.3" height="13.0" fill="#626262"/>
+<text x="860.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">7.5%</text>
+<rect x="360.1" y="268.0" width="21.9" height="13.0" fill="#404040"/>
+<text x="991.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">8.9%</text>
 <text x="28.0" y="342.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">COMMIT MILESTONES  /  365 DAYS</text>
 <text x="28.0" y="381.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="21">#1</text>
 <text x="28.0" y="408.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="15">22 Aug 2026</text>
