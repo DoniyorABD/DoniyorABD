@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="555" viewBox="0 0 960 370" xml:space="preserve">
-<title>Doniyor Abduxakimov | Tashkent | Day | Clear</title>
+<title>Doniyor Abduxakimov | Tashkent | Day | Clouds</title>
 <style>
 text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-variant-ligatures:none}
 @keyframes blink{50%{opacity:.12}}
@@ -35,23 +35,34 @@ text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-
 <rect y="221" width="960" height="17" fill="rgb(16,18,20)"/>
 <rect y="238" width="960" height="17" fill="rgb(15,17,19)"/>
 <rect y="255" width="960" height="17" fill="rgb(14,16,18)"/>
-<text x="647.5" y="38" font-size="9.5" fill="#f4f4f2" font-weight="bold" >++++++++++</text>
-<text x="624.7" y="47" font-size="9.5" fill="#f4f4f2" font-weight="bold" >++++++++++++++++++</text>
-<text x="613.3" y="56" font-size="9.5" fill="#f4f4f2" font-weight="bold" >######################</text>
-<text x="607.6" y="65" font-size="9.5" fill="#f4f4f2" font-weight="bold" >########################</text>
-<text x="601.9" y="74" font-size="9.5" fill="#f4f4f2" font-weight="bold" >##########################</text>
-<text x="596.2" y="83" font-size="9.5" fill="#f4f4f2" font-weight="bold" >############################</text>
-<text x="590.5" y="92" font-size="9.5" fill="#f4f4f2" font-weight="bold" >##############################</text>
-<text x="590.5" y="101" font-size="9.5" fill="#f4f4f2" font-weight="bold" >##############################</text>
-<text x="590.5" y="110" font-size="9.5" fill="#f4f4f2" font-weight="bold" >##############################</text>
-<text x="590.5" y="119" font-size="9.5" fill="#f4f4f2" font-weight="bold" >##############################</text>
-<text x="590.5" y="128" font-size="9.5" fill="#f4f4f2" font-weight="bold" >##############################</text>
-<text x="596.2" y="137" font-size="9.5" fill="#f4f4f2" font-weight="bold" >############################</text>
-<text x="601.9" y="146" font-size="9.5" fill="#f4f4f2" font-weight="bold" >##########################</text>
-<text x="607.6" y="155" font-size="9.5" fill="#f4f4f2" font-weight="bold" >########################</text>
-<text x="613.3" y="164" font-size="9.5" fill="#f4f4f2" font-weight="bold" >######################</text>
-<text x="624.7" y="173" font-size="9.5" fill="#f4f4f2" font-weight="bold" >++++++++++++++++++</text>
-<text x="647.5" y="182" font-size="9.5" fill="#f4f4f2" font-weight="bold" >++++++++++</text>
+<text x="647.5" y="38" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++</text>
+<text x="624.7" y="47" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++++++++++</text>
+<text x="613.3" y="56" font-size="9.5" fill="#575754" font-weight="bold" >######################</text>
+<text x="607.6" y="65" font-size="9.5" fill="#575754" font-weight="bold" >########################</text>
+<text x="601.9" y="74" font-size="9.5" fill="#575754" font-weight="bold" >##########################</text>
+<text x="596.2" y="83" font-size="9.5" fill="#575754" font-weight="bold" >############################</text>
+<text x="590.5" y="92" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="101" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="110" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="119" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="590.5" y="128" font-size="9.5" fill="#575754" font-weight="bold" >##############################</text>
+<text x="596.2" y="137" font-size="9.5" fill="#575754" font-weight="bold" >############################</text>
+<text x="601.9" y="146" font-size="9.5" fill="#575754" font-weight="bold" >##########################</text>
+<text x="607.6" y="155" font-size="9.5" fill="#575754" font-weight="bold" >########################</text>
+<text x="613.3" y="164" font-size="9.5" fill="#575754" font-weight="bold" >######################</text>
+<text x="624.7" y="173" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++++++++++</text>
+<text x="647.5" y="182" font-size="9.5" fill="#575754" font-weight="bold" >++++++++++</text>
+<g class="cloud">
+<text x="571" y="62" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="571" y="73" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="571" y="84" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+<text x="650" y="130" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="650" y="141" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="650" y="152" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+<text x="852" y="75" font-size="13" fill="#bcbcb9" font-weight="bold" >     .--.    </text>
+<text x="852" y="86" font-size="13" fill="#bcbcb9" font-weight="bold" >  .-(    ).  </text>
+<text x="852" y="97" font-size="13" fill="#bcbcb9" font-weight="bold" > (___.__)__) </text>
+</g>
 <text x="570" y="150" font-size="10" fill="#575754" >                  / /                                               </text>
 <text x="570" y="159" font-size="10" fill="#575754" >                 //\,\  / /                      /                  </text>
 <text x="570" y="168" font-size="10" fill="#575754" > /  /          /_/.:./\_/\/\                    //\ /_ /_           </text>
@@ -148,7 +159,7 @@ text{font-family:'Courier New','Liberation Mono',monospace;white-space:pre;font-
 <text x="910" y="257" font-size="11.6" fill="#868683" >|:. .#|</text>
 <text x="28" y="34" font-size="16" fill="#f4f4f2" font-weight="bold" >[ DONIYORABD ]</text>
 <text x="193" y="34" font-size="16" fill="#bcbcb9" >/  TASHKENT  /  UTC+5</text>
-<text x="933" y="27" font-size="14" fill="#bcbcb9" font-weight="bold" text-anchor="end">SUN UP  /  CLEAR</text>
+<text x="933" y="27" font-size="14" fill="#bcbcb9" font-weight="bold" text-anchor="end">SUN UP  /  CLOUDS</text>
 <text x="25" y="66" font-size="13.4" fill="#f4f4f2" font-weight="bold" > ______    ______   __    __  ______  __    __   ______   _______  </text>
 <text x="25" y="78.3" font-size="13.4" fill="#f4f4f2" font-weight="bold" >|      \  /      \ |  \  |  \|      \|  \  /  \ /      \ |       \ </text>
 <text x="25" y="90.6" font-size="13.4" fill="#f4f4f2" font-weight="bold" >| $$$$$$\|  $$$$$$\| $$\ | $$ \$$$$$$ \$$\/  $$|  $$$$$$\| $$$$$$$\</text>
