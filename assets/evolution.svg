@@ -66,16 +66,16 @@
 <rect x="359.7" y="235.0" width="22.3" height="13.0" fill="#404040"/>
 <text x="991.0" y="247.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.1%</text>
 <text x="28.0" y="280.0" fill="#eeeeeb" text-anchor="start" font-weight="500" font-size="16">Jan 2027</text>
-<rect x="137.0" y="268.0" width="103.8" height="13.0" fill="#f8f8f3"/>
-<text x="467.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">42.4%</text>
-<rect x="240.8" y="268.0" width="69.8" height="13.0" fill="#b4b4b1"/>
-<text x="598.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">28.5%</text>
-<rect x="310.6" y="268.0" width="31.2" height="13.0" fill="#898989"/>
-<text x="729.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">12.7%</text>
-<rect x="341.8" y="268.0" width="18.3" height="13.0" fill="#626262"/>
-<text x="860.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">7.5%</text>
-<rect x="360.1" y="268.0" width="21.9" height="13.0" fill="#404040"/>
-<text x="991.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">8.9%</text>
+<rect x="137.0" y="268.0" width="103.0" height="13.0" fill="#f8f8f3"/>
+<text x="467.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">42.1%</text>
+<rect x="240.0" y="268.0" width="70.8" height="13.0" fill="#b4b4b1"/>
+<text x="598.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">28.9%</text>
+<rect x="310.9" y="268.0" width="30.5" height="13.0" fill="#898989"/>
+<text x="729.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">12.4%</text>
+<rect x="341.4" y="268.0" width="17.9" height="13.0" fill="#626262"/>
+<text x="860.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">7.3%</text>
+<rect x="359.2" y="268.0" width="22.8" height="13.0" fill="#404040"/>
+<text x="991.0" y="280.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="16">9.3%</text>
 <text x="28.0" y="342.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">COMMIT MILESTONES  /  365 DAYS</text>
 <text x="28.0" y="381.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="21">#1</text>
 <text x="28.0" y="408.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="15">22 Aug 2026</text>

@@ -6,13 +6,13 @@
 <text x="1052.0" y="36.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="16">DEFAULT BRANCHES  /  365 DAYS</text>
 <path d="M28 57H1052 M28 184H1052 M28 427H1052 M28 590H1052 M608 199V410 M608 445V572" stroke="#464644" fill="none" stroke-width="1"/>
 <text x="30.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">30 DAYS</text>
-<text x="30.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">174</text>
-<text x="30.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 49 prior  /  +255%</text>
+<text x="30.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">203</text>
+<text x="30.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 42 prior  /  +383%</text>
 <text x="381.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">90 DAYS</text>
-<text x="381.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">590</text>
-<text x="381.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 186 prior  /  +217%</text>
+<text x="381.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">620</text>
+<text x="381.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 186 prior  /  +233%</text>
 <text x="732.0" y="89.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">365 DAYS</text>
-<text x="732.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">776</text>
+<text x="732.0" y="129.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="32">806</text>
 <text x="732.0" y="159.0" fill="#b6b6b2" text-anchor="start" font-weight="500" font-size="16">vs 0 prior  /  first activity</text>
 <text x="28.0" y="218.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">MONTHLY COMMITS</text>
 <text x="582.0" y="218.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="14">Latest month to date</text>
@@ -40,10 +40,11 @@
 <rect x="451.0" y="354.0" width="26.0" height="17.0" fill="#a8a8a4"/>
 <text x="464.0" y="345.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">55</text>
 <text x="464.0" y="397.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Nov</text>
-<rect x="497.0" y="316.7" width="26.0" height="54.3" fill="#a8a8a4"/>
-<text x="510.0" y="307.7" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">176</text>
+<rect x="497.0" y="309.6" width="26.0" height="61.4" fill="#a8a8a4"/>
+<text x="510.0" y="300.6" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">199</text>
 <text x="510.0" y="397.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Dec</text>
-<rect x="543.0" y="371.0" width="26.0" height="1.0" fill="#f6f6f4"/>
+<rect x="543.0" y="368.8" width="26.0" height="2.2" fill="#f6f6f4"/>
+<text x="556.0" y="359.8" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">7</text>
 <text x="556.0" y="397.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="15">Jan</text>
 <text x="633.0" y="218.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="17">ACTIVITY MIX</text>
 <text x="1047.0" y="218.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="14">log scale</text>
@@ -56,51 +57,51 @@
 <path d="M839 321L876.62 372.78" stroke="#464644" fill="none" stroke-width="1"/>
 <path d="M839 321L801.38 372.78" stroke="#464644" fill="none" stroke-width="1"/>
 <path d="M839 321L778.13 301.22" stroke="#464644" fill="none" stroke-width="1"/>
-<path d="M839.00 257.00L872.27 310.19L839.00 321.00L822.66 343.49L813.09 312.58Z" stroke="#eeeeed" fill="#dddddd35" stroke-width="2"/>
-<text x="839.0" y="245.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Commits 776</text>
-<text x="968.0" y="301.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">PRs 37</text>
+<path d="M839.00 257.00L872.32 310.18L839.00 321.00L822.76 343.36L813.24 312.63Z" stroke="#eeeeed" fill="#dddddd35" stroke-width="2"/>
+<text x="839.0" y="245.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Commits 806</text>
+<text x="968.0" y="301.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">PRs 38</text>
 <text x="926.0" y="405.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Issues 0</text>
 <text x="750.0" y="405.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Reviews 17</text>
 <text x="710.0" y="301.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="15">Repos 16</text>
 <text x="28.0" y="462.0" fill="#eeeeeb" text-anchor="start" font-weight="700" font-size="16">AUTHOR TIME  /  TASHKENT</text>
 <text x="582.0" y="462.0" fill="#b6b6b2" text-anchor="end" font-weight="500" font-size="15">Peak 14:00–14:59</text>
-<rect x="32.0" y="534.3" width="16.0" height="8.7" fill="#949490"/>
+<rect x="32.0" y="534.4" width="16.0" height="8.6" fill="#949490"/>
 <text x="40.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">00</text>
-<rect x="55.0" y="539.5" width="16.0" height="3.5" fill="#949490"/>
-<rect x="78.0" y="539.5" width="16.0" height="3.5" fill="#949490"/>
-<rect x="101.0" y="536.0" width="16.0" height="7.0" fill="#949490"/>
+<rect x="55.0" y="537.3" width="16.0" height="5.7" fill="#949490"/>
+<rect x="78.0" y="539.6" width="16.0" height="3.4" fill="#949490"/>
+<rect x="101.0" y="536.1" width="16.0" height="6.9" fill="#949490"/>
 <text x="109.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">03</text>
 <rect x="124.0" y="540.1" width="16.0" height="2.9" fill="#949490"/>
-<rect x="147.0" y="534.9" width="16.0" height="8.1" fill="#949490"/>
-<rect x="170.0" y="537.8" width="16.0" height="5.2" fill="#949490"/>
+<rect x="147.0" y="535.0" width="16.0" height="8.0" fill="#949490"/>
+<rect x="170.0" y="537.9" width="16.0" height="5.1" fill="#949490"/>
 <text x="178.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">06</text>
-<rect x="193.0" y="539.5" width="16.0" height="3.5" fill="#949490"/>
-<rect x="216.0" y="538.3" width="16.0" height="4.7" fill="#949490"/>
-<rect x="239.0" y="510.4" width="16.0" height="32.6" fill="#949490"/>
+<rect x="193.0" y="539.6" width="16.0" height="3.4" fill="#949490"/>
+<rect x="216.0" y="538.4" width="16.0" height="4.6" fill="#949490"/>
+<rect x="239.0" y="511.0" width="16.0" height="32.0" fill="#949490"/>
 <text x="247.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">09</text>
-<rect x="262.0" y="502.3" width="16.0" height="40.7" fill="#949490"/>
-<rect x="285.0" y="502.3" width="16.0" height="40.7" fill="#949490"/>
-<rect x="308.0" y="498.8" width="16.0" height="44.2" fill="#949490"/>
+<rect x="262.0" y="503.0" width="16.0" height="40.0" fill="#949490"/>
+<rect x="285.0" y="503.0" width="16.0" height="40.0" fill="#949490"/>
+<rect x="308.0" y="498.4" width="16.0" height="44.6" fill="#949490"/>
 <text x="316.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">12</text>
-<rect x="331.0" y="530.8" width="16.0" height="12.2" fill="#949490"/>
+<rect x="331.0" y="523.0" width="16.0" height="20.0" fill="#949490"/>
 <rect x="354.0" y="479.0" width="16.0" height="64.0" fill="#f6f6f2"/>
-<rect x="377.0" y="491.2" width="16.0" height="51.8" fill="#949490"/>
+<rect x="377.0" y="491.6" width="16.0" height="51.4" fill="#949490"/>
 <text x="385.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">15</text>
-<rect x="400.0" y="501.1" width="16.0" height="41.9" fill="#949490"/>
-<rect x="423.0" y="518.6" width="16.0" height="24.4" fill="#949490"/>
-<rect x="446.0" y="515.7" width="16.0" height="27.3" fill="#949490"/>
+<rect x="400.0" y="501.3" width="16.0" height="41.7" fill="#949490"/>
+<rect x="423.0" y="517.9" width="16.0" height="25.1" fill="#949490"/>
+<rect x="446.0" y="515.6" width="16.0" height="27.4" fill="#949490"/>
 <text x="454.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">18</text>
-<rect x="469.0" y="537.8" width="16.0" height="5.2" fill="#949490"/>
-<rect x="492.0" y="539.5" width="16.0" height="3.5" fill="#949490"/>
-<rect x="515.0" y="541.3" width="16.0" height="1.7" fill="#949490"/>
+<rect x="469.0" y="537.9" width="16.0" height="5.1" fill="#949490"/>
+<rect x="492.0" y="539.6" width="16.0" height="3.4" fill="#949490"/>
+<rect x="515.0" y="540.7" width="16.0" height="2.3" fill="#949490"/>
 <text x="523.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">21</text>
-<rect x="538.0" y="540.7" width="16.0" height="2.3" fill="#949490"/>
-<rect x="561.0" y="531.4" width="16.0" height="11.6" fill="#949490"/>
+<rect x="538.0" y="539.6" width="16.0" height="3.4" fill="#949490"/>
+<rect x="561.0" y="531.6" width="16.0" height="11.4" fill="#949490"/>
 <rect x="647.0" y="487.8" width="28.0" height="55.2" fill="#949490"/>
 <text x="661.0" y="479.8" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">156</text>
 <text x="661.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Mon</text>
-<rect x="707.0" y="507.3" width="28.0" height="35.7" fill="#949490"/>
-<text x="721.0" y="499.3" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">101</text>
+<rect x="707.0" y="500.5" width="28.0" height="42.5" fill="#949490"/>
+<text x="721.0" y="492.5" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">120</text>
 <text x="721.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Tue</text>
 <rect x="767.0" y="474.0" width="28.0" height="69.0" fill="#f6f6f2"/>
 <text x="781.0" y="466.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">195</text>
@@ -108,8 +109,8 @@
 <rect x="827.0" y="504.1" width="28.0" height="38.9" fill="#949490"/>
 <text x="841.0" y="496.1" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">110</text>
 <text x="841.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Thu</text>
-<rect x="887.0" y="494.9" width="28.0" height="48.1" fill="#949490"/>
-<text x="901.0" y="486.9" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">136</text>
+<rect x="887.0" y="491.0" width="28.0" height="52.0" fill="#949490"/>
+<text x="901.0" y="483.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">147</text>
 <text x="901.0" y="567.0" fill="#b6b6b2" text-anchor="middle" font-weight="500" font-size="14">Fri</text>
 <rect x="947.0" y="532.0" width="28.0" height="11.0" fill="#949490"/>
 <text x="961.0" y="524.0" fill="#eeeeeb" text-anchor="middle" font-weight="500" font-size="14">31</text>
